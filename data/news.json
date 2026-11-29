@@ -6,9 +6,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.534610Z",
+      "fetched_at": "2026-11-29T07:20:31.626694Z",
       "language": "Python",
-      "today_stars": 1608
+      "today_stars": 1367
     },
     {
       "title": "obra/superpowers",
@@ -16,9 +16,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.534945Z",
+      "fetched_at": "2026-11-29T07:20:31.627100Z",
       "language": "Shell",
-      "today_stars": 922
+      "today_stars": 819
     },
     {
       "title": "HKUDS/CLI-Anything",
@@ -26,9 +26,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.535194Z",
+      "fetched_at": "2026-11-29T07:20:31.627377Z",
       "language": "Python",
-      "today_stars": 666
+      "today_stars": 561
     },
     {
       "title": "jingyaogong/minimind",
@@ -36,9 +36,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.535437Z",
+      "fetched_at": "2026-11-29T07:20:31.627676Z",
       "language": "Python",
-      "today_stars": 660
+      "today_stars": 395
     },
     {
       "title": "openvinotoolkit/openvino",
@@ -46,9 +46,9 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.536290Z",
+      "fetched_at": "2026-11-29T07:20:31.628663Z",
       "language": "C++",
-      "today_stars": 151
+      "today_stars": 113
     },
     {
       "title": "cathrynlavery/diagram-design",
@@ -56,9 +56,9 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.536567Z",
+      "fetched_at": "2026-11-29T07:20:31.628978Z",
       "language": "HTML",
-      "today_stars": 725
+      "today_stars": 495
     },
     {
       "title": "mvanhorn/last30days-skill",
@@ -66,9 +66,9 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.536790Z",
+      "fetched_at": "2026-11-29T07:20:31.629234Z",
       "language": "Python",
-      "today_stars": 675
+      "today_stars": 513
     },
     {
       "title": "google-labs-code/stitch-skills",
@@ -76,19 +76,19 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.537002Z",
+      "fetched_at": "2026-11-29T07:20:31.629520Z",
       "language": "TypeScript",
-      "today_stars": 311
+      "today_stars": 293
     },
     {
       "title": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.537297Z",
+      "fetched_at": "2026-11-29T07:20:31.629877Z",
       "language": "Shell",
-      "today_stars": 530
+      "today_stars": 908
     },
     {
       "title": "Tracer-Cloud/opensre",
@@ -96,9 +96,9 @@
       "description": "The open-source agent for CI/CD reliability.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.537514Z",
+      "fetched_at": "2026-11-29T07:20:31.630131Z",
       "language": "Python",
-      "today_stars": 328
+      "today_stars": 272
     },
     {
       "title": "zhouxiaoka/autoclip",
@@ -106,18 +106,60 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-11-28T07:42:58.538224Z",
+      "fetched_at": "2026-11-29T07:20:31.630987Z",
       "language": "Python",
-      "today_stars": 718
+      "today_stars": 513
     }
   ],
   "product_hunt": [
     {
-      "title": "Spark AI",
-      "url": "https://www.producthunt.com/products/spark-ai-7",
-      "description": "AI-native permitting & diligence services for data centers Discussion | Link",
+      "title": "airoom",
+      "url": "https://www.producthunt.com/products/airoom",
+      "description": "An open-source control room for your Claude Code agents Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-25T07:30:40Z"
+      "published_at": "2026-11-25T01:21:56Z"
+    },
+    {
+      "title": "gutcheck",
+      "url": "https://www.producthunt.com/products/gutcheck-2",
+      "description": "Check your gut against the internet, inside Claude Code Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-24T09:46:30Z"
+    },
+    {
+      "title": "Cognition SWE-2.1",
+      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "description": "A long-horizon coding model with a 10x faster Ultrafast mode Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-24T19:15:49Z"
+    },
+    {
+      "title": "Microsoft-Decision-1.1",
+      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+      "description": "Microsoft's decision model: calibrated, 2x faster, now GA Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-17T18:45:46Z"
+    },
+    {
+      "title": "Stacktrace",
+      "url": "https://www.producthunt.com/products/stacktrace",
+      "description": "Real-time steering and guardrails for AI agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-27T22:38:05Z"
+    },
+    {
+      "title": "Tallhorn",
+      "url": "https://www.producthunt.com/products/tallhorn",
+      "description": "A native MongoDB® client where AI agents ask before writing Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-22T13:31:17Z"
+    },
+    {
+      "title": "slay",
+      "url": "https://www.producthunt.com/products/slay-3",
+      "description": "AI composition guide camera app for iPhone Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-26T07:23:58Z"
     },
     {
       "title": "Depost AI",
@@ -141,25 +183,18 @@
       "published_at": "2026-11-26T19:18:34Z"
     },
     {
+      "title": "Spark AI",
+      "url": "https://www.producthunt.com/products/spark-ai-7",
+      "description": "AI-native permitting & diligence services for data centers Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-25T07:30:40Z"
+    },
+    {
       "title": "Ploid",
       "url": "https://www.producthunt.com/products/ploid",
       "description": "People search for AI agents, across 2B+ profiles Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-11-26T21:06:26Z"
-    },
-    {
-      "title": "Prosed AI 2.0 + MCP",
-      "url": "https://www.producthunt.com/products/prosed-turn-your-content-into-a-book",
-      "description": "Your company's words, assembled into a book Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-10-27T05:29:10Z"
-    },
-    {
-      "title": "slay",
-      "url": "https://www.producthunt.com/products/slay-3",
-      "description": "AI composition guide camera app for iPhone Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-26T07:23:58Z"
     },
     {
       "title": "Woomool",
@@ -169,11 +204,11 @@
       "published_at": "2026-11-27T05:09:46Z"
     },
     {
-      "title": "Contral",
-      "url": "https://www.producthunt.com/products/contral",
-      "description": "The AI coding agent that checks its work and teaches you Discussion | Link",
+      "title": "Prosed AI 2.0 + MCP",
+      "url": "https://www.producthunt.com/products/prosed-turn-your-content-into-a-book",
+      "description": "Your company's words, assembled into a book Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-26T09:01:10Z"
+      "published_at": "2026-10-27T05:29:10Z"
     },
     {
       "title": "Pushary Calls",
@@ -183,60 +218,25 @@
       "published_at": "2026-11-22T15:44:08Z"
     },
     {
-      "title": "ExtraOrbital",
-      "url": "https://www.producthunt.com/products/extraorbital-deleted-1365752",
-      "description": "✦ Open bar databases, storage buckets & AI keys for agents Discussion | Link",
+      "title": "Contral",
+      "url": "https://www.producthunt.com/products/contral",
+      "description": "The AI coding agent that checks its work and teaches you Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-03T15:25:43Z"
+      "published_at": "2026-11-26T09:01:10Z"
     },
     {
-      "title": "NEXUS",
-      "url": "https://www.producthunt.com/products/nexus-42",
-      "description": "Map codebase locally and AI changes only what you approved Discussion | Link",
+      "title": "Chunkify",
+      "url": "https://www.producthunt.com/products/chunkify",
+      "description": "Video Streaming API for Developers & AI Agents Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-25T12:41:13Z"
+      "published_at": "2026-11-23T10:45:10Z"
     },
     {
-      "title": "Superframes",
-      "url": "https://www.producthunt.com/products/superframes-ai-video-editor",
-      "description": "Brief an AI Director to edit the whole video Discussion | Link",
+      "title": "Remora",
+      "url": "https://www.producthunt.com/products/remora-6",
+      "description": "The long-term memory layer for AI agents Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-26T05:09:09Z"
-    },
-    {
-      "title": "Flurra",
-      "url": "https://www.producthunt.com/products/flurra",
-      "description": "Ask Claude or ChatGPT to edit your videos Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-25T16:34:30Z"
-    },
-    {
-      "title": "Claude-Mem Cloud Sync",
-      "url": "https://www.producthunt.com/products/claude-mem",
-      "description": "Switch devices. Keep your AI agents' memory. Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-26T07:58:18Z"
-    },
-    {
-      "title": "Transept AI",
-      "url": "https://www.producthunt.com/products/transept-ai",
-      "description": "Translate your book in your own voice and prove authorship Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-25T16:34:15Z"
-    },
-    {
-      "title": "Upsolve Harness 2.0",
-      "url": "https://www.producthunt.com/products/upsolve-ai",
-      "description": "A data agent that's 2x faster and learns every user Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-25T22:03:32Z"
-    },
-    {
-      "title": "Hub",
-      "url": "https://www.producthunt.com/products/hub-20",
-      "description": "Run 100 Claude Code or Codex sessions like 5 Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-24T18:34:28Z"
+      "published_at": "2026-11-25T18:28:50Z"
     },
     {
       "title": "Bifura",
@@ -246,11 +246,11 @@
       "published_at": "2026-11-24T15:04:58Z"
     },
     {
-      "title": "WhipDesk",
-      "url": "https://www.producthunt.com/products/whipdesk",
-      "description": "Control AI coding agents from your phone Discussion | Link",
+      "title": "Hub",
+      "url": "https://www.producthunt.com/products/hub-20",
+      "description": "Run 100 Claude Code or Codex sessions like 5 Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-25T21:44:16Z"
+      "published_at": "2026-11-24T18:34:28Z"
     }
   ],
   "openai": [
@@ -540,40 +540,157 @@
   ],
   "hacker_news": [
     {
-      "title": "Google adding official Google AI plan support to Pi coding agent",
-      "url": "https://github.com/earendil-works/pi/pull/12614",
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-11-28T05:42:49Z",
-      "score": 8,
-      "comments": 3
+      "published_at": "2026-11-29T05:24:19Z",
+      "score": 7,
+      "comments": 1
     },
     {
-      "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
-      "url": "https://twitter.com/superalesha/status/2125682626056839259",
+      "title": "Human tutors beat AI at difficult maths teaching",
+      "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-11-28T05:30:51Z",
+      "published_at": "2026-11-29T05:08:00Z",
       "score": 6,
       "comments": 0
     },
     {
-      "title": "Claude has not been trained to sabotage work",
-      "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-11-28T05:21:14Z",
+      "published_at": "2026-11-29T04:54:01Z",
+      "score": 6,
+      "comments": 0
+    },
+    {
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "description": "I just ran into this when I posted a \"Show HN\" and tried replying to some comments. I was using AI to help me draft replies, and dang let me know that this is completely banned on HN. If your post or comment gets classified as genai then your comment is killed immediately and no-one can see it. He shared the tip that they send to users about this: Write any text that you post to HN by hand. Don't use an LLM to generate any of it (not even a tiny bit, including to edit or spruce it up). Reason: the community is super fussy about this right now, and LLM language has a certain quality that is generating quite some backlash when it appears on HN itself. This is a big dividing line at present! See: https://news.ycombinator.com/newsguidelines.html#genai I didn't realize it was so strict, so I just thought I would let everyone know! (Even if many people are already aware of this.) P.S. No AI was used at all during the writing of this post. It actually feels a bit strange to write everything by hand again",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T04:43:45Z",
+      "score": 15,
+      "comments": 16
+    },
+    {
+      "title": "Show HN: Interactive model benchmarks from routing real development work",
+      "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+      "description": "I bought Devin last month mainly to use the free model. I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it gets a large share of the routed work. This is a benchmark of some of the actual tasks I’ve been running through it and other models. I’m impressed with SWE-2.1 so far.",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T04:07:39Z",
+      "score": 6,
+      "comments": 0
+    },
+    {
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T04:05:39Z",
+      "score": 5,
+      "comments": 1
+    },
+    {
+      "title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
+      "url": "https://twitter.com/itsnoahd/status/2126815531189596363",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T03:32:13Z",
+      "score": 9,
+      "comments": 7
+    },
+    {
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T02:49:46Z",
+      "score": 23,
+      "comments": 7
+    },
+    {
+      "title": "Google DeepMind uses Gemini 4 agents to speed up quantum algorithm by up to 290x",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T01:12:48Z",
       "score": 5,
       "comments": 0
     },
     {
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "description": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome!",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T21:47:13Z",
+      "score": 48,
+      "comments": 20
+    },
+    {
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-11-28T01:32:56Z",
-      "score": 156,
-      "comments": 119
+      "published_at": "2026-11-28T20:10:36Z",
+      "score": 65,
+      "comments": 15
+    },
+    {
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat",
+      "description": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if you have any issues or questions. Thanks, Chris",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T18:17:58Z",
+      "score": 39,
+      "comments": 23
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T15:55:54Z",
+      "score": 788,
+      "comments": 318
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T14:09:39Z",
+      "score": 123,
+      "comments": 89
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T11:57:04Z",
+      "score": 302,
+      "comments": 93
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T10:37:40Z",
+      "score": 961,
+      "comments": 375
+    },
+    {
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "description": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running so many different accounts meant that I couldn't use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It's a pain to keep signing in and out of accounts. This also broke the Claude in Chrome extension because that can also only be signed into a single account. Then I needed to manage AI agents that run on my laptop, a VM on my laptop, and multiple VMs on my home server. Claude Code has a messaging feature which is very useful, but agents can't see each other when they run on different machines. The Claude in Chrome extension only works for agents running on the same machine, so my remote agents couldn't help me with anything in the browser. It's really handy when they can access services that I'm already signed into. I set out to solve all of these problems and I ended up building Fleetlayer. It's a control plane and a node binary that you run on all your machines and VMs to connect them all together. It connects to Herdr (and other session managers soon), and it makes it possible for all your AI agents to message each other and access tools and resources on other machines (with permission.) It has a lot more features too: routing webhooks to agents, single sign-on, access rules, approvals, audit logs, remote terminals, remote browser sharing, centralized AI account sign-ins, session summaries, secrets management, and pages and apps (our own self-hosted version of claude.ai artifacts). A few ways to think of it: - The \"Nextcloud\" of claude.ai features (your own self-hosted artifacts, remote control, browser use, etc.) - The \"Arch Linux\" of OpenClaw (build your own agentic systems from swappable components and plugins) You can run everything on your laptop to try it out, then easily move any component to a different machine. If you want to build a proper production-grade home server to run many AI agents, Rust builds, and CI runners, I've also open sourced my own setup as a boilerplate IaC example repo. You just need to install Proxmox and then point your AI agent at the guide [1]. I'd be interested to know if anyone else would find Fleetlayer useful. Please let me know if you have any feature requests! [1] https://fleetlayer.ai/docs/guides/server-setup/",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T08:37:09Z",
+      "score": 32,
+      "comments": 21
     },
     {
       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
@@ -581,8 +698,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-11-27T23:06:29Z",
-      "score": 319,
-      "comments": 130
+      "score": 607,
+      "comments": 210
     },
     {
       "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
@@ -590,17 +707,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-11-27T21:07:34Z",
-      "score": 46,
-      "comments": 23
-    },
-    {
-      "title": "Banks look to dump AI debt",
-      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T20:56:17Z",
-      "score": 36,
-      "comments": 6
+      "score": 79,
+      "comments": 34
     },
     {
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
@@ -608,117 +716,9 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-11-27T20:23:14Z",
-      "score": 56,
-      "comments": 20
-    },
-    {
-      "title": "Claude Code Skills Now Sharable Across Teams",
-      "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T18:36:20Z",
-      "score": 10,
-      "comments": 3
-    },
-    {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "description": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky. Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T15:01:50Z",
-      "score": 365,
-      "comments": 123
-    },
-    {
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-      "description": "https://archive.ph/4hRp8",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T11:09:04Z",
-      "score": 119,
-      "comments": 158
-    },
-    {
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T08:28:08Z",
-      "score": 672,
-      "comments": 304
-    },
-    {
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T06:44:34Z",
-      "score": 701,
-      "comments": 288
-    },
-    {
-      "title": "\"What's Claude's fursona?\" and other questions",
-      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T04:56:18Z",
-      "score": 198,
-      "comments": 186
-    },
-    {
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-26T21:47:45Z",
-      "score": 1114,
-      "comments": 515
-    },
-    {
-      "title": "An introduction to uncertainty in machine learning",
-      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-26T19:04:50Z",
-      "score": 144,
-      "comments": 14
-    },
-    {
-      "title": "Show HN: I wrote an entire Vim manual over 4 years",
-      "url": "http://themouseless.dev/vim/",
-      "description": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic editor step by step, beginning with the foundations up to more advanced features. Of course at the time I did the vimtutor, but it was too dense for me to remember much from it. I also read the entire Vim manual (`:help manual`), but I didn't like it: it was too detailed in places (for example `02.8 Finding help` completely lost me for a while), and other features didn't get the treatment they deserved. So I decided to write my own Vim manual. It took me more than 4 years and 2987 focused pomodoros (1244 hours) of work to finally get it done! The result: - 21 chapters showing the most important Vim features step by step. - 170 exercises with solutions. - Many real-life examples to show how Vim can be used and configured for your own needs. - The related Vim's help pages to dig further into each feature. Most configs are both written in Vimscript and Lua for Neovim users. This book explores the common features between Vim and Neovim, so don't expect anything about Neovim-specific features (like treesitter or LSP for example). - The landing page: https://themouseless.dev/vim/ - A sample of the book with the entire table of contents and the first three chapters covering most of the basics: https://themouseless.dev/content/learning_to_play_vim_sample... . I wrote this with my bare hands, no LLM involved to spoil the fun.",
-      "source": "Hacker News",
-      "published_at": "2026-11-26T14:44:22Z",
-      "score": 305,
-      "comments": 108
-    },
-    {
-      "title": "Testers think they're hitting Claude Opus 5.6 through an Opus 5.5 Extra route",
-      "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-26T14:38:57Z",
-      "score": 47,
-      "comments": 15
-    },
-    {
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-26T09:44:23Z",
-      "score": 420,
-      "comments": 333
-    },
-    {
-      "title": "OpenAI may be in cost control mode",
-      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-11-26T07:33:12Z",
-      "score": 356,
-      "comments": 357
+      "score": 86,
+      "comments": 37
     }
   ],
-  "updated_at": "2026-11-28T07:43:00.430803Z"
+  "updated_at": "2026-11-29T07:20:33.820610Z"
 }
