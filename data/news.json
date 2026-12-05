@@ -1,165 +1,155 @@
 {
   "github_trending": [
     {
-      "title": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.525345Z",
+      "fetched_at": "2026-12-05T07:39:33.898229Z",
       "language": "Python",
-      "today_stars": 1422
+      "today_stars": 28
     },
     {
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.525635Z",
-      "language": "Shell",
-      "today_stars": 904
-    },
-    {
-      "title": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.525824Z",
-      "language": "Python",
-      "today_stars": 585
-    },
-    {
-      "title": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.526009Z",
-      "language": "Python",
-      "today_stars": 513
-    },
-    {
-      "title": "openvinotoolkit/openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.526680Z",
-      "language": "C++",
-      "today_stars": 126
-    },
-    {
-      "title": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.526884Z",
-      "language": "HTML",
-      "today_stars": 759
-    },
-    {
-      "title": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.527058Z",
-      "language": "Python",
-      "today_stars": 689
-    },
-    {
-      "title": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.527225Z",
+      "fetched_at": "2026-12-05T07:39:33.898531Z",
       "language": "TypeScript",
-      "today_stars": 490
+      "today_stars": 66
     },
     {
-      "title": "mjmirza/app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.527443Z",
-      "language": "Shell",
-      "today_stars": 402
-    },
-    {
-      "title": "Tracer-Cloud/opensre",
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "description": "The open-source agent for CI/CD reliability.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.527622Z",
-      "language": "Python",
-      "today_stars": 365
-    },
-    {
-      "title": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-04T01:02:25.528149Z",
-      "language": "Python",
-      "today_stars": 694
+      "fetched_at": "2026-12-05T07:39:33.899185Z",
+      "language": "TypeScript",
+      "today_stars": 215
     }
   ],
   "product_hunt": [
     {
-      "title": "Chui: AI Meeting Notes",
-      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-      "description": "Meeting notes, plus scripts, live help and a voice keyboard Discussion | Link",
+      "title": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "description": "AI that works for every role Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-02T19:32:49Z"
+      "published_at": "2026-11-03T11:31:14Z"
     },
     {
-      "title": "AltaSec",
-      "url": "https://www.producthunt.com/products/altasec",
-      "description": "Quality and security testing for AI chat and voice agents Discussion | Link",
+      "title": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "description": "Accessibility risk scan & AI agent readiness, in 5 minutes Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-02T15:19:06Z"
+      "published_at": "2026-11-27T11:30:36Z"
     },
     {
-      "title": "Waku Agent",
-      "url": "https://www.producthunt.com/products/waku-one",
-      "description": "Say it once on your phone, and every AI agent remembers Discussion | Link",
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "description": "Claude Code and Codex, living in your notch Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-02T20:23:15Z"
+      "published_at": "2026-12-02T12:16:28Z"
     },
     {
-      "title": "siliXon",
-      "url": "https://www.producthunt.com/products/silixon",
-      "description": "Design and order circuit boards from ChatGPT or Claude Discussion | Link",
+      "title": "Pictory",
+      "url": "https://www.producthunt.com/products/pictory",
+      "description": "Make complete videos in Pictory, Claude, or ChatGPT Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-02T15:54:39Z"
+      "published_at": "2026-11-27T17:12:04Z"
     },
     {
-      "title": "Backdrop",
-      "url": "https://www.producthunt.com/products/backdrop",
-      "description": "Create AI coworkers for any workflow Discussion | Link",
+      "title": "Otari by Mozilla AI",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "description": "Every model and tool your agents need Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-02T02:01:16Z"
+      "published_at": "2026-07-02T13:33:06Z"
     },
     {
-      "title": "Eevi",
-      "url": "https://www.producthunt.com/products/eevi",
-      "description": "An AI language tutor you talk with, now with Apple CarPlay Discussion | Link",
+      "title": "finerd split",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "description": "An AI agent for splitting expenses in your group chat Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-01T16:01:00Z"
+      "published_at": "2026-11-27T10:48:43Z"
     },
     {
-      "title": "MAI Realtime 1",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "description": "Microsoft's first speech-to-speech model, from $0.01/min Discussion | Link",
+      "title": "AI Mobile Testing",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "description": "QA agents test and verify your app before every release Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-17T18:44:04Z"
+      "published_at": "2026-12-01T14:45:19Z"
+    },
+    {
+      "title": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "description": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T12:03:12Z"
+    },
+    {
+      "title": "Google Search Console AI Insights",
+      "url": "https://www.producthunt.com/products/google",
+      "description": "Track your website's visibility in Google AI Search Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-02T17:19:13Z"
+    },
+    {
+      "title": "Ripply Notes",
+      "url": "https://www.producthunt.com/products/ripply-notes",
+      "description": "Sticky notes for your ChatGPT, Claude and Gemini chats Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T16:59:03Z"
+    },
+    {
+      "title": "Chrupio",
+      "url": "https://www.producthunt.com/products/chrupio",
+      "description": "Records Slack huddles, knows voices, runs on Claude Code Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T18:06:51Z"
+    },
+    {
+      "title": "1send",
+      "url": "https://www.producthunt.com/products/1send",
+      "description": "Let your app, or your AI agent, send email in one call Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T22:13:06Z"
+    },
+    {
+      "title": "Thren",
+      "url": "https://www.producthunt.com/products/thren",
+      "description": "AI agents that reason over your team's real knowledge Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T13:26:14Z"
+    },
+    {
+      "title": "Propello",
+      "url": "https://www.producthunt.com/products/propello-2",
+      "description": "Turn Claude / Codex sub into an app builder like lovable Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T07:39:28Z"
+    },
+    {
+      "title": "Trotta Mail",
+      "url": "https://www.producthunt.com/products/trotta",
+      "description": "Email for AI agents, screened before they read it Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T18:54:33Z"
+    },
+    {
+      "title": "Loupe",
+      "url": "https://www.producthunt.com/products/loupe-7",
+      "description": "Point at your Mac app. Your agent fixes it. Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T02:31:31Z"
+    },
+    {
+      "title": "Experiential Observability",
+      "url": "https://www.producthunt.com/products/experiential-labs",
+      "description": "Agent first observability Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T05:39:33Z"
     },
     {
       "title": "Dark Studio",
@@ -169,11 +159,11 @@
       "published_at": "2026-12-02T16:13:38Z"
     },
     {
-      "title": "CreateOS Sandbox OSS",
-      "url": "https://www.producthunt.com/products/createos",
-      "description": "Open-source sandboxes for AI agents. Fast and secure. Discussion | Link",
+      "title": "AltaSec",
+      "url": "https://www.producthunt.com/products/altasec",
+      "description": "Quality and security testing for AI chat and voice agents Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-01T15:12:25Z"
+      "published_at": "2026-11-02T15:19:06Z"
     },
     {
       "title": "athletedata MCP",
@@ -181,79 +171,23 @@
       "description": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-11-30T17:14:23Z"
-    },
-    {
-      "title": "Rook for Agent Assurance",
-      "url": "https://www.producthunt.com/products/lambdatest",
-      "description": "Test your AI agents across workflows, tools and actions Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-26T12:56:24Z"
-    },
-    {
-      "title": "Wiro AI",
-      "url": "https://www.producthunt.com/products/wiro-ai",
-      "description": "AI agents with their own computer do the work you outsource Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-21T02:07:31Z"
-    },
-    {
-      "title": "VoxFusion Command Mode",
-      "url": "https://www.producthunt.com/products/voxfusion",
-      "description": "Voice commands in any app using your local AI CLIs Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-02T16:22:38Z"
-    },
-    {
-      "title": "SocialTap",
-      "url": "https://www.producthunt.com/products/socialtap",
-      "description": "Social media data API for developers and AI agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-29T19:26:01Z"
-    },
-    {
-      "title": "pagent",
-      "url": "https://www.producthunt.com/products/pagent",
-      "description": "A/B tests without the work. Your AI Experiment Engineer Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-10-13T12:16:19Z"
-    },
-    {
-      "title": "Orbit",
-      "url": "https://www.producthunt.com/products/orbit-413",
-      "description": "A cloud drive that streams files, for you and your AI agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-02T08:12:25Z"
-    },
-    {
-      "title": "Phanera",
-      "url": "https://www.producthunt.com/products/phanera",
-      "description": "Open-source AI personas that usability test your website Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-01T16:29:29Z"
-    },
-    {
-      "title": "GWork",
-      "url": "https://www.producthunt.com/products/gptbots-ai",
-      "description": "A safe way to bring AI to employees where they already work Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-27T09:45:53Z"
-    },
-    {
-      "title": "Kai",
-      "url": "https://www.producthunt.com/products/kai-9001",
-      "description": "AI sticky notes: never make a mistake again Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-02T07:07:21Z"
-    },
-    {
-      "title": "Atelier by Drippy",
-      "url": "https://www.producthunt.com/products/drippy-beta",
-      "description": "AI-Powered 3D Creative Studio for Modern Streetwear Brands Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-27T12:33:05Z"
     }
   ],
   "openai": [
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "OpenAI",
+      "published_at": "2026-12-04T16:00:00Z"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "OpenAI",
+      "published_at": "2026-12-04T00:00:00Z"
+    },
     {
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
@@ -367,20 +301,6 @@
       "published_at": "2026-11-24T11:00:00Z"
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "source": "OpenAI",
-      "published_at": "2026-11-24T00:00:00Z"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "description": "OpenAI 官方更新。",
-      "source": "OpenAI",
-      "published_at": "2026-11-24T00:00:00Z"
-    },
-    {
       "title": "How Intentful uses dots to make more time for growth",
       "url": "https://openai.com/business/customer-stories/intentful-dots",
       "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
@@ -388,11 +308,11 @@
       "published_at": "2026-11-24T00:00:00Z"
     },
     {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "source": "OpenAI",
-      "published_at": "2026-11-23T21:20:00Z"
+      "published_at": "2026-11-24T00:00:00Z"
     }
   ],
   "anthropic": [],
@@ -540,185 +460,185 @@
   ],
   "hacker_news": [
     {
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "OpenAI hasn't proved P=BQP",
+      "url": "https://twitter.com/markchen90/status/2129032404861907422",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-04T00:23:05Z",
-      "score": 33,
-      "comments": 45
-    },
-    {
-      "title": "Why Salesforce stopped reporting AI revenue",
-      "url": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T23:49:30Z",
-      "score": 6,
-      "comments": 2
-    },
-    {
-      "title": "DoorDash says customer data was accessed in AI-assisted cybersecurity breach",
-      "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T23:41:06Z",
-      "score": 7,
+      "published_at": "2026-12-05T05:43:25Z",
+      "score": 8,
       "comments": 0
     },
     {
-      "title": "Honeypots that hack the hacking agent back",
-      "url": "https://github.com/NebuSec/ArtexPot",
+      "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+      "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-03T21:20:34Z",
-      "score": 25,
-      "comments": 8
+      "published_at": "2026-12-05T04:22:13Z",
+      "score": 9,
+      "comments": 0
     },
     {
-      "title": "AI Doesn't Mean What You Think It Does",
-      "url": "https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/",
+      "title": "Your Ambition is your Agent's Bottleneck",
+      "url": "https://twitter.com/addyosmani/status/2128026328871952420",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-03T21:04:49Z",
-      "score": 4,
+      "published_at": "2026-12-05T04:13:34Z",
+      "score": 5,
+      "comments": 2
+    },
+    {
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T04:02:45Z",
+      "score": 9,
       "comments": 1
     },
     {
-      "title": "Multiple LLM systems exhibit robust semantic collapse",
-      "url": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D",
+      "title": "eBay bans sale of AI toys",
+      "url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-03T20:59:44Z",
-      "score": 14,
-      "comments": 8
-    },
-    {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T20:58:47Z",
-      "score": 216,
-      "comments": 202
-    },
-    {
-      "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T19:43:11Z",
-      "score": 6,
-      "comments": 2
-    },
-    {
-      "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
-      "url": "https://twitter.com/drakefjustin/status/2128545577956782355",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T18:50:51Z",
-      "score": 19,
-      "comments": 9
-    },
-    {
-      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T17:59:50Z",
-      "score": 103,
-      "comments": 89
-    },
-    {
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T17:32:51Z",
-      "score": 795,
-      "comments": 195
-    },
-    {
-      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "url": "https://arktype.io/docs/blog/3.0",
-      "description": "ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompilation process that fully leverages the capabilities of our set-theoretic type system to output JS that is 15x faster to validate, 21x smaller and 63x quicker to start than Zod 4. in our internal tests, agents have generally been successful in one shotting a migration, so testing it out on a branch is cheap! would love to hear your thoughts and answer any questions. thanks, David",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T17:15:40Z",
-      "score": 37,
-      "comments": 8
-    },
-    {
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T16:22:57Z",
-      "score": 493,
-      "comments": 415
-    },
-    {
-      "title": "Show HN: 3–5x faster inference for computer vision models, fastforks",
-      "url": "https://github.com/kleinicke/fastforks",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T16:22:26Z",
-      "score": 5,
-      "comments": 3
-    },
-    {
-      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-      "url": "https://github.com/parterburn/even-more-gestures",
-      "description": "Hey HN...I'm Paul Arterburn and I've been dabbling in software for a few decades now. I built this tool to scratch my own itch: after relying so heavily on BetterTouchTool and spending so much time setting it up, I wanted a way to expand my most used gestures to every app I use (and then easily share my setup as I've found it to be a huge productivity hack over the years). It's intentionally opinionated: twist to change tabs, pinch to close and spread to open tabs, 4-finger swipes for sidebars, 3-finger click to open links in a new tab. I've always built on the web, and Claude has made it way too easy (and fun) to expand that skillset to native apps. I open-sourced this one, because I've always wanted a way to share these added gestures with coworkers who kept asking how I move around my Mac so quick. The download link is at the top of the repo and requires accessibility permissions (it can't be in the app store because it uses the private multitouch framework). Lmk if I missed any obvious presets to include...the full list to scan is here: https://paularterburn.com/even-more-gestures/#apps",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T16:07:38Z",
-      "score": 18,
-      "comments": 4
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T15:52:34Z",
-      "score": 396,
-      "comments": 144
-    },
-    {
-      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T14:56:10Z",
-      "score": 44,
-      "comments": 17
-    },
-    {
-      "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
-      "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T10:20:19Z",
-      "score": 45,
+      "published_at": "2026-12-05T03:03:06Z",
+      "score": 4,
       "comments": 0
     },
     {
-      "title": "Task Force Realizing AI's Promise for All Americans",
-      "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+      "title": "AI leaders clash over surrendering human free will",
+      "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-03T08:58:41Z",
-      "score": 25,
-      "comments": 24
+      "published_at": "2026-12-05T03:02:47Z",
+      "score": 7,
+      "comments": 3
     },
     {
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "url": "https://ai-killchain.airwars.org",
+      "title": "The human centipede that is AI Twitter",
+      "url": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-03T08:18:38Z",
-      "score": 533,
-      "comments": 412
+      "published_at": "2026-12-05T03:01:27Z",
+      "score": 6,
+      "comments": 1
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "description": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:56:13Z",
+      "score": 171,
+      "comments": 91
+    },
+    {
+      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:54:12Z",
+      "score": 30,
+      "comments": 1
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T00:32:42Z",
+      "score": 486,
+      "comments": 204
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "description": "https://archive.ph/vNsW4",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T22:01:24Z",
+      "score": 168,
+      "comments": 25
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "description": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter. Files are not uploaded, everything stays on your device, the model downloads once and then it works offline. It runs on the GPU/CPU and you dont need account. This 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too. The site works on any operating system and on phones, but there is one minus that on phones not all tools work, because everything runs on the hardware of the device where you open the site: a phone, a laptop or a tablet. The code is not open souce. I am not an IT guy and not a hacker. I built this site for my own needs with the help of AI and I belive this site will help many other people too.",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T20:58:12Z",
+      "score": 33,
+      "comments": 13
+    },
+    {
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T20:23:20Z",
+      "score": 27,
+      "comments": 7
+    },
+    {
+      "title": "LLM on an Amiga 1200",
+      "url": "https://blog.alb42.de/2026/12/03/llm-on-an-amiga-1200/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T19:44:23Z",
+      "score": 3,
+      "comments": 0
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T19:33:25Z",
+      "score": 114,
+      "comments": 45
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T19:32:35Z",
+      "score": 165,
+      "comments": 82
+    },
+    {
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T19:20:57Z",
+      "score": 50,
+      "comments": 66
+    },
+    {
+      "title": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "description": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T19:15:57Z",
+      "score": 22,
+      "comments": 9
+    },
+    {
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T18:44:07Z",
+      "score": 48,
+      "comments": 30
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T18:03:19Z",
+      "score": 346,
+      "comments": 197
     }
   ],
-  "updated_at": "2026-12-04T01:02:28.532107Z"
+  "updated_at": "2026-12-05T07:39:35.328286Z"
 }
