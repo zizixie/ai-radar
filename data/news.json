@@ -1,57 +1,143 @@
 {
   "github_trending": [
     {
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-05T07:39:33.898229Z",
-      "language": "Python",
-      "today_stars": 28
-    },
-    {
       "title": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-05T07:39:33.898531Z",
+      "fetched_at": "2026-12-06T07:26:48.281939Z",
       "language": "TypeScript",
-      "today_stars": 66
+      "today_stars": 499
     },
     {
-      "title": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-05T07:39:33.899185Z",
-      "language": "TypeScript",
-      "today_stars": 215
+      "fetched_at": "2026-12-06T07:26:48.282276Z",
+      "language": "Python",
+      "today_stars": 81
+    },
+    {
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-06T07:26:48.282608Z",
+      "language": "Python",
+      "today_stars": 181
+    },
+    {
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-06T07:26:48.283388Z",
+      "language": "C++",
+      "today_stars": 804
+    },
+    {
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-06T07:26:48.283652Z",
+      "language": "C++",
+      "today_stars": 173
+    },
+    {
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-06T07:26:48.284330Z",
+      "language": "Python",
+      "today_stars": 397
     }
   ],
   "product_hunt": [
     {
-      "title": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
-      "description": "AI that works for every role Discussion | Link",
+      "title": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "description": "Open 4B/8B vision-language models with 3D grounding Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-03T11:31:14Z"
+      "published_at": "2026-12-04T06:31:39Z"
     },
     {
-      "title": "Zeniscan",
-      "url": "https://www.producthunt.com/products/zeniscan",
-      "description": "Accessibility risk scan & AI agent readiness, in 5 minutes Discussion | Link",
+      "title": "SHOTCOUNT",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "description": "AI that counts every basketball shot, live, from your phone Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-27T11:30:36Z"
+      "published_at": "2026-11-29T14:37:51Z"
     },
     {
-      "title": "NotchOne",
-      "url": "https://www.producthunt.com/products/notchone",
-      "description": "Claude Code and Codex, living in your notch Discussion | Link",
+      "title": "CybeDefend Open Source",
+      "url": "https://www.producthunt.com/products/cybedefend",
+      "description": "The open source Snyk alternative your coding agent runs Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-02T12:16:28Z"
+      "published_at": "2026-11-09T14:32:43Z"
+    },
+    {
+      "title": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "description": "The video editor for humans and AI agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-30T23:47:54Z"
+    },
+    {
+      "title": "Toat",
+      "url": "https://www.producthunt.com/products/toat",
+      "description": "AI assistant with its own phone, so you can put yours down Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-02T06:00:56Z"
+    },
+    {
+      "title": "ROOTKey MCP",
+      "url": "https://www.producthunt.com/products/rootkey-mcp",
+      "description": "Connect any AI assistant to ROOTKey, with your permissions Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-04T15:09:11Z"
+    },
+    {
+      "title": "Personae",
+      "url": "https://www.producthunt.com/products/personae-4",
+      "description": "Run multiple Claude accounts at once Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T07:59:49Z"
+    },
+    {
+      "title": "Wispr Flow Canto-2",
+      "url": "https://www.producthunt.com/products/wisprflow",
+      "description": "Wispr Flow's new speech model, 10x bigger than Canto-1 Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-24T19:13:18Z"
+    },
+    {
+      "title": "Notion Notetaker",
+      "url": "https://www.producthunt.com/products/notion",
+      "description": "Meeting memory for you, your team and your AI agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-01T17:14:30Z"
+    },
+    {
+      "title": "Writer Mode",
+      "url": "https://www.producthunt.com/products/writer-mode",
+      "description": "A calm, accessible workspace for writing, research & AI Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T02:05:02Z"
+    },
+    {
+      "title": "Furl",
+      "url": "https://www.producthunt.com/products/furl",
+      "description": "Get back the space your dev tools and AI agents left behind Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-19T18:14:52Z"
     },
     {
       "title": "Pictory",
@@ -61,11 +147,32 @@
       "published_at": "2026-11-27T17:12:04Z"
     },
     {
+      "title": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "description": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T12:03:12Z"
+    },
+    {
       "title": "Otari by Mozilla AI",
       "url": "https://www.producthunt.com/products/mozilla-ai",
       "description": "Every model and tool your agents need Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-07-02T13:33:06Z"
+    },
+    {
+      "title": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "description": "AI that works for every role Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-03T11:31:14Z"
+    },
+    {
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "description": "Claude Code and Codex, living in your notch Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-02T12:16:28Z"
     },
     {
       "title": "finerd split",
@@ -75,18 +182,11 @@
       "published_at": "2026-11-27T10:48:43Z"
     },
     {
-      "title": "AI Mobile Testing",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "description": "QA agents test and verify your app before every release Discussion | Link",
+      "title": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "description": "Accessibility risk scan & AI agent readiness, in 5 minutes Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-01T14:45:19Z"
-    },
-    {
-      "title": "Daymoon",
-      "url": "https://www.producthunt.com/products/daymoon",
-      "description": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-03T12:03:12Z"
+      "published_at": "2026-11-27T11:30:36Z"
     },
     {
       "title": "Google Search Console AI Insights",
@@ -96,84 +196,21 @@
       "published_at": "2026-12-02T17:19:13Z"
     },
     {
-      "title": "Ripply Notes",
-      "url": "https://www.producthunt.com/products/ripply-notes",
-      "description": "Sticky notes for your ChatGPT, Claude and Gemini chats Discussion | Link",
+      "title": "AI Mobile Testing",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "description": "QA agents test and verify your app before every release Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-03T16:59:03Z"
-    },
-    {
-      "title": "Chrupio",
-      "url": "https://www.producthunt.com/products/chrupio",
-      "description": "Records Slack huddles, knows voices, runs on Claude Code Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-03T18:06:51Z"
-    },
-    {
-      "title": "1send",
-      "url": "https://www.producthunt.com/products/1send",
-      "description": "Let your app, or your AI agent, send email in one call Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-03T22:13:06Z"
-    },
-    {
-      "title": "Thren",
-      "url": "https://www.producthunt.com/products/thren",
-      "description": "AI agents that reason over your team's real knowledge Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-03T13:26:14Z"
-    },
-    {
-      "title": "Propello",
-      "url": "https://www.producthunt.com/products/propello-2",
-      "description": "Turn Claude / Codex sub into an app builder like lovable Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-04T07:39:28Z"
-    },
-    {
-      "title": "Trotta Mail",
-      "url": "https://www.producthunt.com/products/trotta",
-      "description": "Email for AI agents, screened before they read it Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-03T18:54:33Z"
-    },
-    {
-      "title": "Loupe",
-      "url": "https://www.producthunt.com/products/loupe-7",
-      "description": "Point at your Mac app. Your agent fixes it. Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-04T02:31:31Z"
-    },
-    {
-      "title": "Experiential Observability",
-      "url": "https://www.producthunt.com/products/experiential-labs",
-      "description": "Agent first observability Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-04T05:39:33Z"
-    },
-    {
-      "title": "Dark Studio",
-      "url": "https://www.producthunt.com/products/dark-studio",
-      "description": "Turns AI agents into skilled video editors Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-02T16:13:38Z"
-    },
-    {
-      "title": "AltaSec",
-      "url": "https://www.producthunt.com/products/altasec",
-      "description": "Quality and security testing for AI chat and voice agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-02T15:19:06Z"
-    },
-    {
-      "title": "athletedata MCP",
-      "url": "https://www.producthunt.com/products/athletedata-mcp",
-      "description": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-30T17:14:23Z"
+      "published_at": "2026-12-01T14:45:19Z"
     }
   ],
   "openai": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source": "OpenAI",
+      "published_at": "2026-12-05T09:00:00Z"
+    },
     {
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -233,7 +270,7 @@
     {
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "source": "OpenAI",
       "published_at": "2026-12-02T08:00:00Z"
     },
@@ -301,16 +338,9 @@
       "published_at": "2026-11-24T11:00:00Z"
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "source": "OpenAI",
-      "published_at": "2026-11-24T00:00:00Z"
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "description": "OpenAI 官方更新。",
       "source": "OpenAI",
       "published_at": "2026-11-24T00:00:00Z"
     }
@@ -460,185 +490,185 @@
   ],
   "hacker_news": [
     {
-      "title": "OpenAI hasn't proved P=BQP",
-      "url": "https://twitter.com/markchen90/status/2129032404861907422",
-      "description": "Hacker News 上的 AI 相关讨论。",
+      "title": "Ask HN: Are PRs still the right way to review AI written code?",
+      "url": "https://news.ycombinator.com/item?id=50780860",
+      "description": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times? If you have opinions or ideas, hit me up, I'd love to chat :) (@DavidEstrine on X)",
       "source": "Hacker News",
-      "published_at": "2026-12-05T05:43:25Z",
-      "score": 8,
-      "comments": 0
+      "published_at": "2026-12-06T04:08:14Z",
+      "score": 14,
+      "comments": 8
     },
     {
-      "title": "OpenAI growth stalls, reigniting fears about the AI boom",
-      "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-05T04:22:13Z",
-      "score": 9,
-      "comments": 0
+      "published_at": "2026-12-06T03:58:28Z",
+      "score": 18,
+      "comments": 17
     },
     {
-      "title": "Your Ambition is your Agent's Bottleneck",
-      "url": "https://twitter.com/addyosmani/status/2128026328871952420",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-05T04:13:34Z",
-      "score": 5,
-      "comments": 2
+      "published_at": "2026-12-06T03:58:14Z",
+      "score": 15,
+      "comments": 4
     },
     {
-      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-05T04:02:45Z",
-      "score": 9,
-      "comments": 1
+      "published_at": "2026-12-06T02:30:00Z",
+      "score": 55,
+      "comments": 4
     },
     {
-      "title": "eBay bans sale of AI toys",
-      "url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
+      "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+      "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-05T03:03:06Z",
-      "score": 4,
-      "comments": 0
-    },
-    {
-      "title": "AI leaders clash over surrendering human free will",
-      "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T03:02:47Z",
-      "score": 7,
+      "published_at": "2026-12-06T02:26:00Z",
+      "score": 15,
       "comments": 3
     },
     {
-      "title": "The human centipede that is AI Twitter",
-      "url": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter",
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-05T03:01:27Z",
+      "published_at": "2026-12-06T02:04:16Z",
+      "score": 16,
+      "comments": 1
+    },
+    {
+      "title": "Centralized AI Games, Centralized AI Prizes",
+      "url": "https://www.pond.is/p/centralized-ai-games-centralized",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T01:31:19Z",
       "score": 6,
-      "comments": 1
+      "comments": 2
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "description": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T01:56:13Z",
-      "score": 171,
-      "comments": 91
-    },
-    {
-      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-05T01:54:12Z",
-      "score": 30,
-      "comments": 1
+      "published_at": "2026-12-06T00:06:28Z",
+      "score": 258,
+      "comments": 85
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-05T00:32:42Z",
-      "score": 486,
-      "comments": 204
+      "published_at": "2026-12-06T00:06:27Z",
+      "score": 56,
+      "comments": 29
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "description": "https://archive.ph/vNsW4",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T22:01:24Z",
-      "score": 168,
-      "comments": 25
-    },
-    {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com/",
-      "description": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter. Files are not uploaded, everything stays on your device, the model downloads once and then it works offline. It runs on the GPU/CPU and you dont need account. This 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too. The site works on any operating system and on phones, but there is one minus that on phones not all tools work, because everything runs on the hardware of the device where you open the site: a phone, a laptop or a tablet. The code is not open souce. I am not an IT guy and not a hacker. I built this site for my own needs with the help of AI and I belive this site will help many other people too.",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T20:58:12Z",
-      "score": 33,
-      "comments": 13
-    },
-    {
-      "title": "AI may not be a bubble. But the way we're financing it might be",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-04T20:23:20Z",
-      "score": 27,
+      "published_at": "2026-12-05T23:13:03Z",
+      "score": 152,
+      "comments": 49
+    },
+    {
+      "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+      "url": "https://github.com/nichochar/ari",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T22:26:13Z",
+      "score": 6,
+      "comments": 2
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T21:20:56Z",
+      "score": 179,
+      "comments": 70
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T20:43:01Z",
+      "score": 341,
+      "comments": 230
+    },
+    {
+      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T18:38:28Z",
+      "score": 17,
+      "comments": 2
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "description": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming: - h2o groupby: 2.2x faster on 1 core, 1.6x on 8 - PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores) - h2o joins: 27% faster on 1 core, 13% slower on 8 Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start: try: df = query.collect(engine=IbexEngine()) except NotImplementedError: df = query.collect(engine=\"streaming\") Caveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS: pip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0 The Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T18:37:56Z",
+      "score": 25,
       "comments": 7
     },
     {
-      "title": "LLM on an Amiga 1200",
-      "url": "https://blog.alb42.de/2026/12/03/llm-on-an-amiga-1200/",
+      "title": "What local AI setups run on your hardware? (206 real builds)",
+      "url": "https://localusecases.com/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-04T19:44:23Z",
-      "score": 3,
+      "published_at": "2026-12-05T17:55:49Z",
+      "score": 7,
       "comments": 0
     },
     {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "url": "https://arxiv.org/abs/2612.02638",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-04T19:33:25Z",
-      "score": 114,
-      "comments": 45
+      "published_at": "2026-12-05T17:34:14Z",
+      "score": 12,
+      "comments": 0
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "description": "https://openai.com/index/joint-statement-recent-advances-cry...",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T17:22:31Z",
+      "score": 1057,
+      "comments": 718
+    },
+    {
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-04T19:32:35Z",
-      "score": 165,
-      "comments": 82
+      "published_at": "2026-12-05T17:04:27Z",
+      "score": 57,
+      "comments": 5
     },
     {
-      "title": "Who is accountable for the acts of AI systems?",
-      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-04T19:20:57Z",
-      "score": 50,
-      "comments": 66
-    },
-    {
-      "title": "Show HN: Plastic disk force chain simulator",
-      "url": "https://forcechains.jkool.dev/",
-      "description": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T19:15:57Z",
-      "score": 22,
-      "comments": 9
-    },
-    {
-      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T18:44:07Z",
-      "score": 48,
-      "comments": 30
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T18:03:19Z",
-      "score": 346,
-      "comments": 197
+      "published_at": "2026-12-05T15:38:36Z",
+      "score": 380,
+      "comments": 131
     }
   ],
-  "updated_at": "2026-12-05T07:39:35.328286Z"
+  "updated_at": "2026-12-06T07:26:50.469029Z"
 }
