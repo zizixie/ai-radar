@@ -1,14 +1,14 @@
 {
   "github_trending": [
     {
-      "title": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-06T07:26:48.281939Z",
-      "language": "TypeScript",
-      "today_stars": 499
+      "fetched_at": "2026-12-07T08:01:13.041232Z",
+      "language": "C++",
+      "today_stars": 1170
     },
     {
       "title": "jundot/omlx",
@@ -16,9 +16,29 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-06T07:26:48.282276Z",
+      "fetched_at": "2026-12-07T08:01:13.042254Z",
       "language": "Python",
-      "today_stars": 81
+      "today_stars": 306
+    },
+    {
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-07T08:01:13.043003Z",
+      "language": "TypeScript",
+      "today_stars": 702
+    },
+    {
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-07T08:01:13.043621Z",
+      "language": "Python",
+      "today_stars": 2723
     },
     {
       "title": "unslothai/unsloth",
@@ -26,90 +46,56 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-06T07:26:48.282608Z",
+      "fetched_at": "2026-12-07T08:01:13.043997Z",
       "language": "Python",
-      "today_stars": 181
+      "today_stars": 476
     },
     {
-      "title": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-06T07:26:48.283388Z",
-      "language": "C++",
-      "today_stars": 804
-    },
-    {
-      "title": "ggml-org/llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-06T07:26:48.283652Z",
-      "language": "C++",
-      "today_stars": 173
-    },
-    {
-      "title": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-06T07:26:48.284330Z",
+      "fetched_at": "2026-12-07T08:01:13.044916Z",
       "language": "Python",
-      "today_stars": 397
+      "today_stars": 73
     }
   ],
   "product_hunt": [
     {
-      "title": "Molmo 3",
-      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
-      "description": "Open 4B/8B vision-language models with 3D grounding Discussion | Link",
+      "title": "Human Required",
+      "url": "https://www.producthunt.com/products/human-required",
+      "description": "Human Required is a Mac focus app for AI coding Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-04T06:31:39Z"
+      "published_at": "2026-11-24T16:10:02Z"
     },
     {
-      "title": "SHOTCOUNT",
-      "url": "https://www.producthunt.com/products/shotcount",
-      "description": "AI that counts every basketball shot, live, from your phone Discussion | Link",
+      "title": "Nibbu",
+      "url": "https://www.producthunt.com/products/nibbu",
+      "description": "A Dynamic Island for every Mac, with Claude Code inside Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-29T14:37:51Z"
+      "published_at": "2026-11-24T05:22:38Z"
     },
     {
-      "title": "CybeDefend Open Source",
-      "url": "https://www.producthunt.com/products/cybedefend",
-      "description": "The open source Snyk alternative your coding agent runs Discussion | Link",
+      "title": "Mira",
+      "url": "https://www.producthunt.com/products/mirasim",
+      "description": "The agent workspace for builders who can't stop shipping Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-09T14:32:43Z"
+      "published_at": "2026-11-18T09:34:41Z"
     },
     {
-      "title": "Excalideo",
-      "url": "https://www.producthunt.com/products/excalideo",
-      "description": "The video editor for humans and AI agents Discussion | Link",
+      "title": "dl.new",
+      "url": "https://www.producthunt.com/products/dl-new",
+      "description": "A router with a flat bill for your coding agent Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-30T23:47:54Z"
+      "published_at": "2026-11-25T05:36:48Z"
     },
     {
-      "title": "Toat",
-      "url": "https://www.producthunt.com/products/toat",
-      "description": "AI assistant with its own phone, so you can put yours down Discussion | Link",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://www.producthunt.com/products/qwen3",
+      "description": "The first open-weight Qwen4 model built for local setups Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-02T06:00:56Z"
-    },
-    {
-      "title": "ROOTKey MCP",
-      "url": "https://www.producthunt.com/products/rootkey-mcp",
-      "description": "Connect any AI assistant to ROOTKey, with your permissions Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-04T15:09:11Z"
-    },
-    {
-      "title": "Personae",
-      "url": "https://www.producthunt.com/products/personae-4",
-      "description": "Run multiple Claude accounts at once Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-04T07:59:49Z"
+      "published_at": "2026-12-04T04:34:02Z"
     },
     {
       "title": "Wispr Flow Canto-2",
@@ -119,11 +105,60 @@
       "published_at": "2026-11-24T19:13:18Z"
     },
     {
+      "title": "ROOTKey MCP",
+      "url": "https://www.producthunt.com/products/rootkey-mcp",
+      "description": "Connect any AI assistant to ROOTKey, with your permissions Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-04T15:09:11Z"
+    },
+    {
+      "title": "Toat",
+      "url": "https://www.producthunt.com/products/toat",
+      "description": "AI assistant with its own phone, so you can put yours down Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-02T06:00:56Z"
+    },
+    {
+      "title": "CybeDefend Open Source",
+      "url": "https://www.producthunt.com/products/cybedefend",
+      "description": "The open source Snyk alternative your coding agent runs Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-09T14:32:43Z"
+    },
+    {
+      "title": "SHOTCOUNT",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "description": "AI that counts every basketball shot, live, from your phone Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-29T14:37:51Z"
+    },
+    {
       "title": "Notion Notetaker",
       "url": "https://www.producthunt.com/products/notion",
       "description": "Meeting memory for you, your team and your AI agents Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-12-01T17:14:30Z"
+    },
+    {
+      "title": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "description": "The video editor for humans and AI agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-30T23:47:54Z"
+    },
+    {
+      "title": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "description": "Open 4B/8B vision-language models with 3D grounding Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T06:31:39Z"
+    },
+    {
+      "title": "Personae",
+      "url": "https://www.producthunt.com/products/personae-4",
+      "description": "Run multiple Claude accounts at once Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T07:59:49Z"
     },
     {
       "title": "Writer Mode",
@@ -138,69 +173,6 @@
       "description": "Get back the space your dev tools and AI agents left behind Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-11-19T18:14:52Z"
-    },
-    {
-      "title": "Pictory",
-      "url": "https://www.producthunt.com/products/pictory",
-      "description": "Make complete videos in Pictory, Claude, or ChatGPT Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-27T17:12:04Z"
-    },
-    {
-      "title": "Daymoon",
-      "url": "https://www.producthunt.com/products/daymoon",
-      "description": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-03T12:03:12Z"
-    },
-    {
-      "title": "Otari by Mozilla AI",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "description": "Every model and tool your agents need Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-07-02T13:33:06Z"
-    },
-    {
-      "title": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
-      "description": "AI that works for every role Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-03T11:31:14Z"
-    },
-    {
-      "title": "NotchOne",
-      "url": "https://www.producthunt.com/products/notchone",
-      "description": "Claude Code and Codex, living in your notch Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-02T12:16:28Z"
-    },
-    {
-      "title": "finerd split",
-      "url": "https://www.producthunt.com/products/finerd-split",
-      "description": "An AI agent for splitting expenses in your group chat Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-27T10:48:43Z"
-    },
-    {
-      "title": "Zeniscan",
-      "url": "https://www.producthunt.com/products/zeniscan",
-      "description": "Accessibility risk scan & AI agent readiness, in 5 minutes Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-27T11:30:36Z"
-    },
-    {
-      "title": "Google Search Console AI Insights",
-      "url": "https://www.producthunt.com/products/google",
-      "description": "Track your website's visibility in Google AI Search Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-02T17:19:13Z"
-    },
-    {
-      "title": "AI Mobile Testing",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "description": "QA agents test and verify your app before every release Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-01T14:45:19Z"
     }
   ],
   "openai": [
@@ -490,31 +462,121 @@
   ],
   "hacker_news": [
     {
-      "title": "Ask HN: Are PRs still the right way to review AI written code?",
-      "url": "https://news.ycombinator.com/item?id=50780860",
-      "description": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times? If you have opinions or ideas, hit me up, I'd love to chat :) (@DavidEstrine on X)",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T04:08:14Z",
-      "score": 14,
-      "comments": 8
-    },
-    {
-      "title": "Time to Replace the Managers with AI?",
-      "url": "https://openexecutive.ai",
+      "title": "Eric S. Raymond: Jensen Huang takedown was about open-source AI",
+      "url": "https://twitter.com/esrtweet/status/2129681978777600207",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-06T03:58:28Z",
-      "score": 18,
+      "published_at": "2026-12-07T05:20:21Z",
+      "score": 11,
+      "comments": 5
+    },
+    {
+      "title": "DOJ now investigating Alice Huang for potential foreign agent violations",
+      "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T03:00:23Z",
+      "score": 9,
+      "comments": 0
+    },
+    {
+      "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T02:37:57Z",
+      "score": 13,
+      "comments": 5
+    },
+    {
+      "title": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
+      "url": "https://github.com/tksuns12/maac",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T00:20:31Z",
+      "score": 6,
+      "comments": 0
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T22:53:09Z",
+      "score": 344,
+      "comments": 89
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T20:29:13Z",
+      "score": 284,
+      "comments": 281
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T20:02:17Z",
+      "score": 97,
+      "comments": 18
+    },
+    {
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://opsh.dev/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T17:20:26Z",
+      "score": 30,
       "comments": 17
     },
     {
-      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
-      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-06T03:58:14Z",
-      "score": 15,
-      "comments": 4
+      "published_at": "2026-12-06T17:08:35Z",
+      "score": 94,
+      "comments": 31
+    },
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T16:04:41Z",
+      "score": 870,
+      "comments": 308
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T14:46:23Z",
+      "score": 344,
+      "comments": 196
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T13:36:11Z",
+      "score": 915,
+      "comments": 300
+    },
+    {
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T12:32:50Z",
+      "score": 582,
+      "comments": 456
     },
     {
       "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
@@ -522,35 +584,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-06T02:30:00Z",
-      "score": 55,
-      "comments": 4
-    },
-    {
-      "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
-      "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T02:26:00Z",
-      "score": 15,
-      "comments": 3
-    },
-    {
-      "title": "Six Experts on Reclaiming AI for the Public Good",
-      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T02:04:16Z",
-      "score": 16,
-      "comments": 1
-    },
-    {
-      "title": "Centralized AI Games, Centralized AI Prizes",
-      "url": "https://www.pond.is/p/centralized-ai-games-centralized",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T01:31:19Z",
-      "score": 6,
-      "comments": 2
+      "score": 110,
+      "comments": 34
     },
     {
       "title": "The bitter lesson for agent memory",
@@ -558,8 +593,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-06T00:06:28Z",
-      "score": 258,
-      "comments": 85
+      "score": 611,
+      "comments": 182
     },
     {
       "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
@@ -567,8 +602,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-06T00:06:27Z",
-      "score": 56,
-      "comments": 29
+      "score": 127,
+      "comments": 85
     },
     {
       "title": "I gave Claude a $100 drone and some instructions",
@@ -576,71 +611,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-05T23:13:03Z",
-      "score": 152,
-      "comments": 49
-    },
-    {
-      "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
-      "url": "https://github.com/nichochar/ari",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T22:26:13Z",
-      "score": 6,
-      "comments": 2
-    },
-    {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T21:20:56Z",
-      "score": 179,
-      "comments": 70
-    },
-    {
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T20:43:01Z",
-      "score": 341,
-      "comments": 230
-    },
-    {
-      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T18:38:28Z",
-      "score": 17,
-      "comments": 2
-    },
-    {
-      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-      "url": "https://ibexlang.org/polars.html",
-      "description": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming: - h2o groupby: 2.2x faster on 1 core, 1.6x on 8 - PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores) - h2o joins: 27% faster on 1 core, 13% slower on 8 Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start: try: df = query.collect(engine=IbexEngine()) except NotImplementedError: df = query.collect(engine=\"streaming\") Caveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS: pip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0 The Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T18:37:56Z",
-      "score": 25,
-      "comments": 7
-    },
-    {
-      "title": "What local AI setups run on your hardware? (206 real builds)",
-      "url": "https://localusecases.com/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T17:55:49Z",
-      "score": 7,
-      "comments": 0
-    },
-    {
-      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
-      "url": "https://arxiv.org/abs/2612.02638",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T17:34:14Z",
-      "score": 12,
-      "comments": 0
+      "score": 320,
+      "comments": 119
     },
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -648,17 +620,8 @@
       "description": "https://openai.com/index/joint-statement-recent-advances-cry...",
       "source": "Hacker News",
       "published_at": "2026-12-05T17:22:31Z",
-      "score": 1057,
-      "comments": 718
-    },
-    {
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T17:04:27Z",
-      "score": 57,
-      "comments": 5
+      "score": 1228,
+      "comments": 822
     },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -666,9 +629,18 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-05T15:38:36Z",
-      "score": 380,
-      "comments": 131
+      "score": 483,
+      "comments": 160
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T14:23:49Z",
+      "score": 152,
+      "comments": 71
     }
   ],
-  "updated_at": "2026-12-06T07:26:50.469029Z"
+  "updated_at": "2026-12-07T08:01:15.291000Z"
 }
