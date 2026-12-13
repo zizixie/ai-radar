@@ -6,59 +6,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.106556Z",
+      "fetched_at": "2026-12-13T13:22:56.956057Z",
       "language": "JavaScript",
-      "today_stars": 1273
-    },
-    {
-      "title": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.107084Z",
-      "language": "Python",
-      "today_stars": 926
-    },
-    {
-      "title": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.107289Z",
-      "language": "Go",
-      "today_stars": 1501
-    },
-    {
-      "title": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.107701Z",
-      "language": "JavaScript",
-      "today_stars": 1418
-    },
-    {
-      "title": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.108088Z",
-      "language": "TypeScript",
-      "today_stars": 223
-    },
-    {
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.108279Z",
-      "language": "Python",
-      "today_stars": 336
+      "today_stars": 1067
     },
     {
       "title": "DietrichGebert/ponytail",
@@ -66,42 +16,155 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.108511Z",
+      "fetched_at": "2026-12-13T13:22:56.956347Z",
       "language": "JavaScript",
-      "today_stars": 1110
+      "today_stars": 1323
     },
     {
-      "title": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-12T14:44:39.108701Z",
-      "language": "Go",
-      "today_stars": 293
+      "fetched_at": "2026-12-13T13:22:56.956548Z",
+      "language": "JavaScript",
+      "today_stars": 835
+    },
+    {
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-13T13:22:56.957154Z",
+      "language": "TypeScript",
+      "today_stars": 78
+    },
+    {
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-13T13:22:56.957376Z",
+      "language": "Rust",
+      "today_stars": 193
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-13T13:22:56.957572Z",
+      "language": "Python",
+      "today_stars": 579
+    },
+    {
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-13T13:22:56.957758Z",
+      "language": "Python",
+      "today_stars": 65
+    },
+    {
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-13T13:22:56.957952Z",
+      "language": "Python",
+      "today_stars": 27
     }
   ],
   "product_hunt": [
+    {
+      "title": "LocalBrief",
+      "url": "https://www.producthunt.com/products/localbrief",
+      "description": "100% offline AI meeting recorder & studio for iPhone & Mac Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-08T02:13:44Z"
+    },
+    {
+      "title": "Agent+ by Tarrasmart",
+      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+      "description": "Every missed chat in one inbox, plus tools to sell Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-06T11:18:55Z"
+    },
+    {
+      "title": "Aucert",
+      "url": "https://www.producthunt.com/products/aucert",
+      "description": "AI experts that test your mobile app on every build Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-11T17:21:37Z"
+    },
+    {
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "description": "AI mastering that runs in your browser – no upload to master Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-12T06:51:14Z"
+    },
+    {
+      "title": "DocsAlot Support Widget",
+      "url": "https://www.producthunt.com/products/docsalot-2",
+      "description": "AI support answers from your docs, right on your website Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-11T22:23:47Z"
+    },
+    {
+      "title": "SoftSync",
+      "url": "https://www.producthunt.com/products/softsync",
+      "description": "The all-in-one AI CRM for growth Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-08T21:40:23Z"
+    },
+    {
+      "title": "ArtifactKit",
+      "url": "https://www.producthunt.com/products/artifactkit",
+      "description": "One home for the artifacts you make with any AI agent Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-04T11:51:13Z"
+    },
+    {
+      "title": "Google MedGemma 2",
+      "url": "https://www.producthunt.com/products/google",
+      "description": "Google's open health AI model that runs on a phone Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-03T17:10:40Z"
+    },
+    {
+      "title": "Treehouse",
+      "url": "https://www.producthunt.com/products/treehouse-2",
+      "description": "A shared folder for your team and your AI agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-11-27T21:12:58Z"
+    },
+    {
+      "title": "Gemini Transcribe 1 & Live 1",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "description": "Google's speech-to-text for live calls and long recordings Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-10T17:12:43Z"
+    },
+    {
+      "title": "Roma",
+      "url": "https://www.producthunt.com/products/roma-2",
+      "description": "The to-do list for your AI agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-11T15:47:27Z"
+    },
     {
       "title": "Tickabee",
       "url": "https://www.producthunt.com/products/tickabee",
       "description": "Schedule social media inside ChatGPT and Claude Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-11-10T17:48:26Z"
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "url": "https://www.producthunt.com/products/openai",
-      "description": "OpenAI's new flagship that sees, hears and works for hours Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-11T21:25:35Z"
-    },
-    {
-      "title": "SidePulse",
-      "url": "https://www.producthunt.com/products/sidepulse",
-      "description": "Your AI agents’ status, glowing in your MacBook’s SD slot Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-10-16T09:12:46Z"
     },
     {
       "title": "Tabifai",
@@ -113,23 +176,9 @@
     {
       "title": "SoloRiff",
       "url": "https://www.producthunt.com/products/soloriff",
-      "description": "AI sales agent: finds customers, runs demos, closes deals Discussion | Link",
+      "description": "Proactive AI sales agent finds leads, runs demos, wins deals Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-12-11T15:43:21Z"
-    },
-    {
-      "title": "Roma",
-      "url": "https://www.producthunt.com/products/roma-2",
-      "description": "The to-do list for your AI agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-11T15:47:27Z"
-    },
-    {
-      "title": "Weaver",
-      "url": "https://www.producthunt.com/products/weaver-5",
-      "description": "Your proactive AI agent for email and message Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-11T01:56:00Z"
     },
     {
       "title": "SnapDraw 2.0",
@@ -139,88 +188,11 @@
       "published_at": "2026-12-05T14:59:08Z"
     },
     {
-      "title": "frugl",
-      "url": "https://www.producthunt.com/products/frugl-3",
-      "description": "Fine-tune a 1B LLM on your machine. No cloud GPU. Discussion | Link",
+      "title": "GPT-6.3 Astra",
+      "url": "https://www.producthunt.com/products/openai",
+      "description": "OpenAI's new flagship that sees, hears and works for hours Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-10T14:49:42Z"
-    },
-    {
-      "title": "Claude Duet",
-      "url": "https://www.producthunt.com/products/claude",
-      "description": "Proactive AI agent for work Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-11T00:59:43Z"
-    },
-    {
-      "title": "Nico",
-      "url": "https://www.producthunt.com/products/nico-2",
-      "description": "AI desktop buddy. Share your screen, talk about anything. Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-10T04:15:53Z"
-    },
-    {
-      "title": "Claude Explore",
-      "url": "https://www.producthunt.com/products/claude-explore",
-      "description": "Find, remix, and share what people make with Claude Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-09T20:23:10Z"
-    },
-    {
-      "title": "Lumo Code",
-      "url": "https://www.producthunt.com/products/proton-2",
-      "description": "Private AI coding for your terminal Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-11T07:10:11Z"
-    },
-    {
-      "title": "Brandfetch for ChatGPT",
-      "url": "https://www.producthunt.com/products/brandfetch",
-      "description": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-10T20:23:53Z"
-    },
-    {
-      "title": "Behavly",
-      "url": "https://www.producthunt.com/products/behavly-2",
-      "description": "Agentic Analytics and Lifecycle Email for SaaS Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-10T17:40:36Z"
-    },
-    {
-      "title": "Solar Mini 4.5 by Upstage",
-      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
-      "description": "A compact AI model for coding and document agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-01T05:08:15Z"
-    },
-    {
-      "title": "Tacit Headphones",
-      "url": "https://www.producthunt.com/products/tacit-headphones",
-      "description": "Headphones that turn silently mouthed words into AI prompts Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-01T17:04:55Z"
-    },
-    {
-      "title": "Superintendent",
-      "url": "https://www.producthunt.com/products/superintendent-app",
-      "description": "SQL desktop app for you and your AI, for CSVs and databases Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-11T03:12:33Z"
-    },
-    {
-      "title": "Hronika",
-      "url": "https://www.producthunt.com/products/hronika",
-      "description": "Version control for AI agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-07T10:00:43Z"
-    },
-    {
-      "title": "Altertable.ai",
-      "url": "https://www.producthunt.com/products/altertable",
-      "description": "The agentic platform that puts your company data to work Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-01T13:00:38Z"
+      "published_at": "2026-12-11T21:25:35Z"
     }
   ],
   "openai": [
@@ -510,13 +482,76 @@
   ],
   "hacker_news": [
     {
-      "title": "Canadian province sues OpenAI over Tumbler Ridge school shooting",
-      "url": "https://www.bbc.com/news/articles/c3wyz2rkgrx0o",
+      "title": "Ask HN: How to measure what a token-saving tool saves?",
+      "url": "https://news.ycombinator.com/item?id=50874373",
+      "description": "i've been working on what the title says. i think what llm optimization repos are missing is a way for users to track what they're actually saving, so they can check that the tool is doing anything, instead of every now and then doing two runs (one without the tool and one with it) to see if it still works. i've been trying this on the following repo: https://github.com/nmayp/carpool, but my results have not been the best. if this problem interests you, i wrote up what i've achieved in here: https://github.com/nmayp/carpool/blob/main/bench/optimizer_lab/FINDINGS-session-savings.md",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T09:36:49Z",
+      "score": 13,
+      "comments": 0
+    },
+    {
+      "title": "What AI has taken from my students",
+      "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-12T13:55:48Z",
-      "score": 6,
+      "published_at": "2026-12-13T08:22:40Z",
+      "score": 13,
+      "comments": 2
+    },
+    {
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+      "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T08:13:05Z",
+      "score": 9,
       "comments": 1
+    },
+    {
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T21:12:15Z",
+      "score": 64,
+      "comments": 69
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T21:00:02Z",
+      "score": 183,
+      "comments": 155
+    },
+    {
+      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T18:44:52Z",
+      "score": 58,
+      "comments": 16
+    },
+    {
+      "title": "Show HN: Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "description": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view keyboard shortcuts for navigation custom theme design - you don't like the color you make your own and save it custom profiles so that you can save a combination timeline view favicons open source",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T17:58:30Z",
+      "score": 39,
+      "comments": 21
+    },
+    {
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T16:36:49Z",
+      "score": 20,
+      "comments": 2
     },
     {
       "title": "Show HN: No Slop UI",
@@ -524,17 +559,8 @@
       "description": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo.",
       "source": "Hacker News",
       "published_at": "2026-12-12T12:34:40Z",
-      "score": 5,
-      "comments": 4
-    },
-    {
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "description": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day. Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules: * Bounded budget, e.g. 15 minutes * Must be purely procedural, i.e. no imagegen nor pre-defined assets * Single prompt, single shot, no follow-ups * No external libraries nor dependencies * No skills nor MCPs except the tools that the model/harness needs to test the game (these can be held fixed and specified in advance) * Some kind of a simple evaluation metric such as \"how far off from AAA title it is\" On that point I feel procedural generation of media, like games and videos has come a long way just in the past 6 months. [1] https://acatovic.github.io/wickfall/ [2] https://x.com/xikhar/status/2127443467651747840",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T10:19:00Z",
-      "score": 30,
-      "comments": 15
+      "score": 182,
+      "comments": 125
     },
     {
       "title": "Search smuggling: AI rigs its research to prove its point",
@@ -542,35 +568,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-12T06:09:21Z",
-      "score": 366,
-      "comments": 111
-    },
-    {
-      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-      "url": "https://www.signalandnoise.email/projects/geb-astra/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T05:52:09Z",
-      "score": 8,
-      "comments": 2
-    },
-    {
-      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T05:36:53Z",
-      "score": 21,
-      "comments": 2
-    },
-    {
-      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "url": "https://rdui.app",
-      "description": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It's not a heaps serious idea, but I think it could be really fun! I've contributed to GollyGang/Ready, a VTK/OpenCL app that runs RD simulations from .vti scene files. With Claude Code, I turned a lot of my Ready scenes into a web app, so now we can play with RD on any desktop (best with a GPU) or a newish phone. It is still licensed with GPL3, same as Ready. The source is here: https://github.com/danwills/rdui And there's a landing-page with clips here: https://danwills.github.io/rdui/ The magnifying-glass in the 'Rules' menu finds anything by name.. some of the interesting experiments are: - Saturable Schrödinger: Has some lovely oscillating solitons. The Stamp tool has a soliton maker for this rule, so you can place them and collide them.. for example in \"Schrödinger soliton collisions\" - super fun, and it genuinely improved my intuition about how waves can behave like particles when trapped in a soliton! - Sand: the series ended with some (IMO) very beautiful results. - U cavity 6 (empties its cavity sooner): run at 512px or bigger, it reliably keeps cycling through its planned events! WebGPU should work by default in Chrome and Edge on Windows, Mac and Android. Firefox works but is slower, and Safari should work from iOS/macOS 26. Chrome on Linux needs flags, so here's a command that opens it in its own profile: google-chrome-stable --user-data-dir=$HOME/.config/chrome-webgpu --enable-unsafe-webgpu --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan --new-window \"https://rdui.app\" I'd love to hear any thoughts or ideas! And I'd also love to collaborate with anyone who's interested! (email in my profile)",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T03:38:42Z",
-      "score": 20,
-      "comments": 3
+      "score": 734,
+      "comments": 205
     },
     {
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
@@ -578,17 +577,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-12T01:34:36Z",
-      "score": 86,
-      "comments": 29
-    },
-    {
-      "title": "AI is about to bestow income inequality we've never seen before",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T22:36:40Z",
-      "score": 65,
-      "comments": 33
+      "score": 97,
+      "comments": 40
     },
     {
       "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
@@ -596,8 +586,8 @@
       "description": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a software factory subscription? For example a cloud or maybe even local tool that product managers, engineering manager and engineers can use collaboratively to automate the engineering process? They must be working on something like this and they could win a lot of people over. Most companies are already bought into Claude Code with access to all of their data. Subscribing to the Claude Factory would be an easy upsell if it works well enough.",
       "source": "Hacker News",
       "published_at": "2026-12-11T22:04:24Z",
-      "score": 25,
-      "comments": 21
+      "score": 101,
+      "comments": 136
     },
     {
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
@@ -605,8 +595,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-11T21:12:51Z",
-      "score": 458,
-      "comments": 211
+      "score": 513,
+      "comments": 236
     },
     {
       "title": "GPT-6.3 Astra",
@@ -614,8 +604,8 @@
       "description": "https://x.com/ArtificialAnlys/status/2131467792155312418",
       "source": "Hacker News",
       "published_at": "2026-12-11T18:57:48Z",
-      "score": 1572,
-      "comments": 865
+      "score": 1731,
+      "comments": 984
     },
     {
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
@@ -623,17 +613,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-11T17:12:56Z",
-      "score": 214,
-      "comments": 40
-    },
-    {
-      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T17:03:34Z",
-      "score": 60,
-      "comments": 52
+      "score": 224,
+      "comments": 42
     },
     {
       "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
@@ -641,17 +622,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-11T16:36:22Z",
-      "score": 476,
-      "comments": 326
-    },
-    {
-      "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
-      "url": "https://news.ycombinator.com/item?id=50855370",
-      "description": "TLDR: We contributed $250k of our own business funds to our Stripe Global Payouts account. Stripe shut our account down and has held the $226k balance for 4+ months. -- As a technical cofounder I've long been a huge fan and advocate of Stripe. At our previous startup, we processed tens of millions of dollars through Stripe Connect. We loved it. Well designed APIs, great documentation, excellent customer service... it was a great partnership and I would recommend Stripe to anyone that would listen. It's been several years since then. In our latest business, we needed a secure way to make ACH/Wire payouts. Stripe Global Payouts seemed like the perfect fit. We signed up, jumped through the KYC hoops, and implemented our integration with Global Payouts. We contributed $250k to our Stripe Balance and started making payouts. Then we got the notice, with no detail given, that they were terminating our account due to \"unacceptable level of risk\". It was very disappointing that there was no way to further appeal or talk to a human. But we figured we'd move on and implement another solution. That was 4 months ago, and Stripe has refused to return our $226k in funds that WE added to our own Stripe balance. It appears Stripe no longer has great customer service. Now responses seem to be AI generated nonsense. We appear to be stuck in some sort of AI purgatory where the AI keeps responding as if we are using Stripe Payments (rather than Stripe Global Payouts) and refers to refunding customer payments when we ask about payouts. The most painful part is that our case is as vanilla as it's gets for \"Global Payouts\". We're US citizens doing domestic ACH transfers. We could have literally just used our own bank portal, but we made the mistake of going with Stripe for a more integrated solution. If anyone has any suggestion on getting to a human at Stripe, we'd be incredibly grateful.",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T16:34:39Z",
-      "score": 53,
-      "comments": 16
+      "score": 519,
+      "comments": 356
     },
     {
       "title": "Ask HN: Technical books for learning AI?",
@@ -659,17 +631,8 @@
       "description": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
       "source": "Hacker News",
       "published_at": "2026-12-11T15:57:15Z",
-      "score": 272,
-      "comments": 119
-    },
-    {
-      "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
-      "url": "https://harakamail.com",
-      "description": "I'm Matt Sergeant the author of Haraka. I just release v4 to npm. For those who don't know the project, Haraka is an SMTP (email) server that I wrote to try and solve performance problems I was having with my spamtrap SMTP server written in Perl. It turned out to be quite popular, and is used by the likes of Craigslist and DuckDuckGo. Haraka v4 goes a HUGE step further. It's a massive change from v3. * Full backwards compatibility with v3 * But also now full-suite * IMAP, JMAP, CalDAV, CardDAV, etc * Post-Quantum encryption ready * Full webmail, calendar, contact management * Admin panel * PERFORMANCE! Haraka v4 is built to outperform v3, and all the newcomers * Full ESP delivery suite of features, including traffic shaping, warm up, IP pools, singular queue across a cluster, etc. * Mailing lists built in * And of course, an MCP server so your agent can query your mail https://harakamail.com - there's a slideshow on there that goes through the main features. `npm i -g haraka-suite` to get the full lot. If you only want the SMTP server it's still the old `npm i -g haraka@next`",
-      "source": "Hacker News",
-      "published_at": "2026-12-11T13:41:53Z",
-      "score": 17,
-      "comments": 3
+      "score": 360,
+      "comments": 154
     },
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
@@ -677,18 +640,27 @@
       "description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
       "source": "Hacker News",
       "published_at": "2026-12-11T12:28:05Z",
-      "score": 2025,
-      "comments": 975
+      "score": 2087,
+      "comments": 1007
     },
     {
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-11T09:13:04Z",
-      "score": 124,
-      "comments": 109
+      "published_at": "2026-12-11T08:57:01Z",
+      "score": 994,
+      "comments": 183
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "description": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T05:00:21Z",
+      "score": 1152,
+      "comments": 200
     }
   ],
-  "updated_at": "2026-12-12T14:44:40.616128Z"
+  "updated_at": "2026-12-13T13:22:58.249904Z"
 }
