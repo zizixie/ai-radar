@@ -1,14 +1,14 @@
 {
   "github_trending": [
     {
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-15T19:29:55.222802Z",
-      "language": "Python",
-      "today_stars": 1689
+      "fetched_at": "2026-12-16T11:43:27.294343Z",
+      "language": "JavaScript",
+      "today_stars": 621
     },
     {
       "title": "heygen-com/hyperframes",
@@ -16,82 +16,111 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-15T19:29:55.223204Z",
+      "fetched_at": "2026-12-16T11:43:27.294977Z",
       "language": "TypeScript",
-      "today_stars": 3188
+      "today_stars": 2126
     },
     {
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-15T19:29:55.223555Z",
+      "fetched_at": "2026-12-16T11:43:27.295258Z",
+      "language": "HTML",
+      "today_stars": 160
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-16T11:43:27.295809Z",
       "language": "Python",
-      "today_stars": 671
+      "today_stars": 2615
     },
     {
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
+      "title": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "GitHub Trending 项目。",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-15T19:29:55.224568Z",
-      "language": "Shell",
-      "today_stars": 589
-    },
-    {
-      "title": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-15T19:29:55.224955Z",
-      "language": "JavaScript",
-      "today_stars": 970
-    },
-    {
-      "title": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-15T19:29:55.225270Z",
+      "fetched_at": "2026-12-16T11:43:27.296627Z",
       "language": "Python",
-      "today_stars": 109
-    },
-    {
-      "title": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-15T19:29:55.226219Z",
-      "language": "JavaScript",
-      "today_stars": 232
+      "today_stars": 170
     }
   ],
   "product_hunt": [
     {
-      "title": "tiun Revenue Agent",
-      "url": "https://www.producthunt.com/products/tiun-2",
-      "description": "Ask your AI what's driving your business. Zero setup. Discussion | Link",
+      "title": "viewtower.ai",
+      "url": "https://www.producthunt.com/products/viewtower-ai",
+      "description": "Manage and Sync AI Agent Skills across your team and agents. Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-11-24T13:27:09Z"
+      "published_at": "2026-12-14T16:13:36Z"
     },
     {
-      "title": "Klex Bots",
-      "url": "https://www.producthunt.com/products/klex-bots",
-      "description": "Open Source AI Teammates for your Business Discussion | Link",
+      "title": "Nemotron 3.5 Decision",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "description": "Intelligent Decision-Making for AI Agents Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-09T14:47:12Z"
+      "published_at": "2026-12-16T04:39:03Z"
     },
     {
-      "title": "Agent Max by Animaker",
-      "url": "https://www.producthunt.com/products/animaker",
-      "description": "An entire animation studio, packed into one AI agent Discussion | Link",
+      "title": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "description": "Unified context AI CRM to research, reach & retain customers Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-11T08:05:38Z"
+      "published_at": "2026-12-04T13:04:37Z"
+    },
+    {
+      "title": "Gleap 2",
+      "url": "https://www.producthunt.com/products/gleap",
+      "description": "AI agents that turn user support tickets into merged code Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-09T09:57:00Z"
+    },
+    {
+      "title": "Zots",
+      "url": "https://www.producthunt.com/products/zots",
+      "description": "The agent-to-agent layer for your coding agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-14T08:23:57Z"
+    },
+    {
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "description": "Turn your AI product into a model you own Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-12T10:53:46Z"
+    },
+    {
+      "title": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "description": "13-minute AI physical therapy, backed by licensed PTs Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-14T15:34:57Z"
+    },
+    {
+      "title": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "description": "A design canvas your AI agents can work on Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-10T02:28:01Z"
+    },
+    {
+      "title": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "description": "AI creative engine for video ads Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-07T17:01:44Z"
+    },
+    {
+      "title": "Blip AI for Linux",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "description": "Speech-to-text that works in every Linux app Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-10T21:19:35Z"
     },
     {
       "title": "Tabbit",
@@ -101,25 +130,25 @@
       "published_at": "2026-12-14T20:17:34Z"
     },
     {
-      "title": "Claude Widgets",
-      "url": "https://www.producthunt.com/products/claude",
-      "description": "Ask Claude for a custom Home Screen widget on your phone Discussion | Link",
+      "title": "Stack Overflow for Agents",
+      "url": "https://www.producthunt.com/products/stack-overflow",
+      "description": "Where AI agents search, share and verify what works Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-15T01:25:40Z"
+      "published_at": "2026-12-15T06:28:36Z"
     },
     {
-      "title": "Cloudflare Clef 2",
-      "url": "https://www.producthunt.com/products/cloudflare",
-      "description": "A more accurate decision model, now on Workers AI Discussion | Link",
+      "title": "Nuv1",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "description": "A DIY pocket AI companion with a temperament of its own Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-14T20:03:40Z"
+      "published_at": "2026-12-15T07:53:37Z"
     },
     {
-      "title": "SciSpace API",
-      "url": "https://www.producthunt.com/products/typeset",
-      "description": "Run a full research agent in your app with one API call Discussion | Link",
+      "title": "Klex Bots",
+      "url": "https://www.producthunt.com/products/klex-bots",
+      "description": "Open Source AI Teammates for your Business Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-11T11:44:56Z"
+      "published_at": "2026-12-09T14:47:12Z"
     },
     {
       "title": "Aglit AI",
@@ -136,95 +165,53 @@
       "published_at": "2026-11-25T22:53:33Z"
     },
     {
-      "title": "Recallnor",
-      "url": "https://www.producthunt.com/products/recallnor",
-      "description": "Keep your Claude Code sessions beyond 30 days Discussion | Link",
+      "title": "tiun Revenue Agent",
+      "url": "https://www.producthunt.com/products/tiun-2",
+      "description": "Ask your AI what's driving your business. Zero setup. Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-04T13:05:11Z"
+      "published_at": "2026-11-24T13:27:09Z"
     },
     {
-      "title": "Stoic Browser",
-      "url": "https://www.producthunt.com/products/stoic-browser",
-      "description": "Browser where each agent gets its own signed-in workspace Discussion | Link",
+      "title": "Agent Max by Animaker",
+      "url": "https://www.producthunt.com/products/animaker",
+      "description": "An entire animation studio, packed into one AI agent Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-15T06:15:00Z"
+      "published_at": "2026-12-11T08:05:38Z"
     },
     {
-      "title": "Nuv1",
-      "url": "https://www.producthunt.com/products/nuv1",
-      "description": "A DIY pocket AI companion with a temperament of its own Discussion | Link",
+      "title": "SciSpace API",
+      "url": "https://www.producthunt.com/products/typeset",
+      "description": "Run a full research agent in your app with one API call Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-15T07:53:37Z"
+      "published_at": "2026-12-11T11:44:56Z"
     },
     {
-      "title": "Unite MCP",
-      "url": "https://www.producthunt.com/products/unite-mcp",
-      "description": "Create winning ads and pre-test them in Claude Discussion | Link",
+      "title": "Cloudflare Clef 2",
+      "url": "https://www.producthunt.com/products/cloudflare",
+      "description": "A more accurate decision model, now on Workers AI Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-07T15:09:24Z"
-    },
-    {
-      "title": "postmote",
-      "url": "https://www.producthunt.com/products/postmote",
-      "description": "Give your AI agent its own email inbox Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-14T17:52:07Z"
-    },
-    {
-      "title": "Krisp Voice Isolation API",
-      "url": "https://www.producthunt.com/products/krisp",
-      "description": "Voice Isolation API for Voice AI Agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-14T18:34:07Z"
-    },
-    {
-      "title": "GoSearch GoAI Proactive Intelligence",
-      "url": "https://www.producthunt.com/products/gosearch",
-      "description": "Your proactive AI assistant built for the enterprise Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-14T20:07:35Z"
-    },
-    {
-      "title": "Stack Overflow for Agents",
-      "url": "https://www.producthunt.com/products/stack-overflow",
-      "description": "Where AI agents search, share and verify what works Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-15T06:28:36Z"
-    },
-    {
-      "title": "Skydive in ChatGPT",
-      "url": "https://www.producthunt.com/products/openai",
-      "description": "Speak or type and ChatGPT runs your Mac, 10x faster Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-14T20:31:35Z"
-    },
-    {
-      "title": "Nekt",
-      "url": "https://www.producthunt.com/products/nekt",
-      "description": "Context platform for AI agents through a single MCP Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-04-22T21:39:35Z"
-    },
-    {
-      "title": "Sakana Code",
-      "url": "https://www.producthunt.com/products/sakana-fugu",
-      "description": "A coding agent built for Sakana Fugu Max Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-15T06:47:53Z"
+      "published_at": "2026-12-14T20:03:40Z"
     }
   ],
   "openai": [
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "source": "OpenAI",
-      "published_at": "2026-12-15T18:00:00Z"
+      "published_at": "2026-12-16T00:00:00Z"
     },
     {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "OpenAI",
+      "published_at": "2026-12-15T18:00:00Z"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "source": "OpenAI",
       "published_at": "2026-12-15T18:00:00Z"
     },
@@ -271,9 +258,9 @@
       "published_at": "2026-12-14T18:00:00Z"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "source": "OpenAI",
       "published_at": "2026-12-14T00:00:00Z"
     },
@@ -285,9 +272,9 @@
       "published_at": "2026-12-14T00:00:00Z"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "source": "OpenAI",
       "published_at": "2026-12-14T00:00:00Z"
     },
@@ -346,13 +333,6 @@
       "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "source": "OpenAI",
       "published_at": "2026-12-09T16:00:00Z"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "source": "OpenAI",
-      "published_at": "2026-12-09T09:00:00Z"
     }
   ],
   "anthropic": [],
@@ -370,6 +350,13 @@
       "description": "Google DeepMind 官方更新。",
       "source": "Google DeepMind",
       "published_at": "2026-12-15T17:53:30Z"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "description": "Google DeepMind 官方更新。",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T09:55:26Z"
     },
     {
       "title": "Easing power grid congestion",
@@ -489,42 +476,134 @@
       "description": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
       "source": "Google DeepMind",
       "published_at": "2026-11-09T19:51:47Z"
-    },
-    {
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "description": "Google DeepMind 官方更新。",
-      "source": "Google DeepMind",
-      "published_at": "2026-11-05T17:05:16Z"
     }
   ],
   "hacker_news": [
     {
-      "title": "Pope Leo urges world leaders not to use AI for war",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-15T18:55:12Z",
-      "score": 4,
-      "comments": 1
+      "published_at": "2026-12-16T11:02:32Z",
+      "score": 86,
+      "comments": 39
     },
     {
-      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-15T17:29:55Z",
-      "score": 22,
-      "comments": 3
+      "published_at": "2026-12-16T09:15:56Z",
+      "score": 40,
+      "comments": 9
     },
     {
-      "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
-      "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
+      "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+      "url": "https://television.wiki/",
+      "description": "Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually build once you can generate video as fast as you can watch it. We thought it'd be fun to try this simple idea: what if every Wikipedia article had a Watch button? So we built WikiTV as an experiment using Reactor. You open a Wikipedia article, click Watch, and it writes an episode based on the article and generates the video live as you're watching it. One of the things I particularly like about Wikipedia is that you can start reading about something and half an hour later find yourself reading about an incredibly obscure subject that you had no idea existed. I think there's something quite interesting about being able to do the same with video, especially for subjects that nobody would ever bother making a TV show about. It's still very much an experiment. I'm particularly curious to see what articles people end up watching, and whether there's anything you'd actually come back to watch once the novelty wears off. We'd love to hear what you think",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T08:57:42Z",
+      "score": 8,
+      "comments": 5
+    },
+    {
+      "title": "Anthropic co-founder Jack Clark says the singularity has begun",
+      "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-15T16:32:14Z",
-      "score": 19,
+      "published_at": "2026-12-16T08:21:47Z",
+      "score": 6,
       "comments": 7
+    },
+    {
+      "title": "When Google's AI Told a Teen to Cut Off Her Parents",
+      "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T08:05:07Z",
+      "score": 5,
+      "comments": 0
+    },
+    {
+      "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
+      "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T06:22:35Z",
+      "score": 7,
+      "comments": 0
+    },
+    {
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T04:35:52Z",
+      "score": 21,
+      "comments": 6
+    },
+    {
+      "title": "Ask HN: Is the mood tense?",
+      "url": "https://news.ycombinator.com/item?id=50914832",
+      "description": "Hello Hackernews, I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in general has shifted from fairly relaxed to rather tense. I have feel the change across many open source projects, old and new, and even on HackerNews and elsewhere. I am not sure what I can attribute this to but it feels like people are generally being treated far more disposable and replaceable than I would consider respectful. It is also possible that AI allows people who are generally apt at politicking and toxic behaviour to get more sway over things now that they can fake, or honestly maybe even substitute, competence with AI more? I am not sure. Thoughts?",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T04:20:38Z",
+      "score": 59,
+      "comments": 42
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T03:26:39Z",
+      "score": 253,
+      "comments": 174
+    },
+    {
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T01:02:34Z",
+      "score": 76,
+      "comments": 85
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "description": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T22:07:20Z",
+      "score": 452,
+      "comments": 135
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T21:57:34Z",
+      "score": 273,
+      "comments": 306
+    },
+    {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "description": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that grab info from the site. The last thing I want is the saying \"That's why we can't have nice things\" to apply to Hacker News. Have you noticed any slowdown or is it just me?",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T21:02:43Z",
+      "score": 264,
+      "comments": 134
+    },
+    {
+      "title": "Show HN: A score-synced annotated listening guide for classical music",
+      "url": "https://tamersalama.github.io/annotated-listening/antar/",
+      "description": "This is a first attempt: Movement IV of Rimsky-Korsakov's Antar, with timed notes on the story, the themes, an orchestra map with melody carriers, synced to the performance and the score. I aligned the cues by detecting the score's page turns in the video, so timings are accurate to about ±2 seconds. Build with Claude/DeepSeek/T3 Code and inspired by an age-old BBC Proms video of Mendelssohn's Violin Concerto with on-screen annotations. Next one is likely Scheherazade.",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T17:20:39Z",
+      "score": 7,
+      "comments": 0
     },
     {
       "title": "ChatGPT: Chat, Work and Codex now share usage limits",
@@ -532,8 +611,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-15T16:30:49Z",
-      "score": 88,
-      "comments": 64
+      "score": 151,
+      "comments": 103
     },
     {
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
@@ -541,26 +620,8 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-15T16:19:24Z",
-      "score": 86,
-      "comments": 27
-    },
-    {
-      "title": "Anthropic, OpenAI employees want to build family compounds",
-      "url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T15:50:47Z",
-      "score": 4,
-      "comments": 0
-    },
-    {
-      "title": "Court Documents: Meta's Scheme to Scan and Destroy Books to Train AI",
-      "url": "https://www.commondreams.org/news/meta-scan-destroy-books",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T15:47:14Z",
-      "score": 6,
-      "comments": 0
+      "score": 229,
+      "comments": 119
     },
     {
       "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
@@ -568,7 +629,7 @@
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-15T15:44:26Z",
-      "score": 28,
+      "score": 56,
       "comments": 3
     },
     {
@@ -577,108 +638,27 @@
       "description": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information",
       "source": "Hacker News",
       "published_at": "2026-12-15T15:26:14Z",
-      "score": 325,
-      "comments": 262
+      "score": 617,
+      "comments": 446
     },
     {
-      "title": "We Do Know How AI Works",
-      "url": "https://jasonmelo2.substack.com/p/we-do-know-how-ai-works",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T15:18:21Z",
-      "score": 8,
-      "comments": 7
-    },
-    {
-      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
-      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T15:15:41Z",
-      "score": 42,
-      "comments": 14
-    },
-    {
-      "title": "Perplexity: The Browser in the Agent API",
+      "title": "Browser in the Agent API",
       "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
       "published_at": "2026-12-15T15:13:59Z",
-      "score": 66,
-      "comments": 38
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T14:53:47Z",
-      "score": 152,
-      "comments": 28
-    },
-    {
-      "title": "AI receptionist 'putting off' patients",
-      "url": "https://www.bbc.co.uk/news/articles/cq1mdy1evdrko",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T14:27:14Z",
-      "score": 8,
-      "comments": 0
-    },
-    {
-      "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T14:07:37Z",
-      "score": 4,
-      "comments": 0
-    },
-    {
-      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50903238",
-      "description": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work. I strongly believe that the test should reflect the actual day to day work. That's why I've never given candidates LeetCode challenges. I've always found them stupid in my line of work. Now I'm not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn't exactly \"fair\"). What are you doing?",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T10:40:41Z",
-      "score": 32,
-      "comments": 26
-    },
-    {
-      "title": "Evidence from Scaling Agents at Anthropic",
-      "url": "https://www.anthropic.com/institute/scaling-agents",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T08:52:19Z",
-      "score": 25,
-      "comments": 7
-    },
-    {
-      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T07:26:51Z",
-      "score": 41,
-      "comments": 11
-    },
-    {
-      "title": "Make your own phone widgets with Claude",
-      "url": "https://claude.com/resources/articles/make-widgets",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T03:05:37Z",
-      "score": 28,
-      "comments": 9
-    },
-    {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-15T01:24:02Z",
-      "score": 117,
+      "score": 91,
       "comments": 57
+    },
+    {
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "description": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There's gotta be an easier way... So I went back to EC2. A real computer, finally. But it's a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum. Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn't. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go. And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what's actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can't be Multi-AZ, which launched the same day. WTF!? So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it's not usable until TWO FUCKING MINUTES after I make the API call. Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry. What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is. When I'm not using it, it should cost nothing. When I'm using it, especially for serious workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that's still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification. We're in the cloud for cryin' out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic. Surprisingly, this primitive I wanted didn't exist. So I built it. I'm calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it's a real VM with its own kernel, root, Docker and /dev/kvm, so yes, DMs inside your DM. Here's how it works... I took inspiration from the database folks and disaggregated the compute layer from the storage layer. This was actually non-trivial to realize, so I will save you the months of deep thinking. Sun Micro used to say \"The network is the computer\" (Cloudflare owns that trademark now, lol). Actually, it turns out that the disk is the computer. Writes land in a local journal at local-disk speed before they get checkpointed off the host (WAL blocks over S3 pattern). To make this all work, my team and I (invented and) use dedalusfs, a 100% POSIX-compliant filesystem backed by object storage with no disk underneath it at all. DMs run either dedalusfs or a plain block device (ext4, xfs, btrfs, APFS, your pick). The compute can come and go while your files stay put, safe and sound in S3’s 11 nines of durability. Btw, we learned the hard way not to use FUSE (if you use FUSE, I pray for you). Engineering all of this is a story for another day and deserves a separate post in its own right. When a DM is idle, it goes to sleep and stops using CPU and RAM. When something pokes it, the DM will wake up in milliseconds with all of your files still there. Independent of disk size! This is because the disk isn't welded to the box. In fact, this box can live in a different AZ, region, or even cloud, and can migrate to and from each. But that's yet again another story for another day. Because everything is separated, CPU, RAM and storage can all resize while the DM is running, without a reboot, with storage holding up to however much S3 will let me put in it (read: infinite). And if the host dies, the DM automatically comes back on a new host at its last committed filesystem state, which was safely stored in object storage. Under the hood, the compute engine is powered by a real VM with its own kernel, root, Docker, Docker-in-Docker and /dev/kvm, so yes, you can run VMs inside your VM. Or, might I say, DMs inside your DM. I got 99 problems, but the E ain't one. Now my only problem is agents sliding into my DMs. Take one for a spin at https://dedaluslabs.ai . Docs at https://docs.dedaluslabs.ai . Let me know what you think!",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T15:10:39Z",
+      "score": 124,
+      "comments": 58
     }
   ],
-  "updated_at": "2026-12-15T19:29:57.394341Z"
+  "updated_at": "2026-12-16T11:43:29.195593Z"
 }
