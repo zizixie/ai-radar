@@ -1,24 +1,14 @@
 {
   "github_trending": [
     {
-      "title": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.609391Z",
+      "fetched_at": "2026-12-22T06:39:55.643712Z",
       "language": "Python",
-      "today_stars": 1240
-    },
-    {
-      "title": "HiveForensics-AI/knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.609606Z",
-      "language": "JavaScript",
-      "today_stars": 327
+      "today_stars": 753
     },
     {
       "title": "Leonxlnx/cinetic",
@@ -26,49 +16,19 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.609773Z",
+      "fetched_at": "2026-12-22T06:39:55.644102Z",
       "language": "TypeScript",
-      "today_stars": 1369
+      "today_stars": 1926
     },
     {
-      "title": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.609910Z",
-      "language": "TypeScript",
-      "today_stars": 57
-    },
-    {
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.610060Z",
-      "language": "Rust",
-      "today_stars": 180
-    },
-    {
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.610328Z",
+      "fetched_at": "2026-12-22T06:39:55.644396Z",
       "language": "Python",
-      "today_stars": 613
-    },
-    {
-      "title": "SnailSploit/Claude-Red",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.610590Z",
-      "language": "Python",
-      "today_stars": 188
+      "today_stars": 1839
     },
     {
       "title": "fastrepl/anarlog",
@@ -76,18 +36,171 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-21T05:32:22.610742Z",
+      "fetched_at": "2026-12-22T06:39:55.645273Z",
       "language": "Rust",
-      "today_stars": 533
+      "today_stars": 793
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.645550Z",
+      "language": "Python",
+      "today_stars": 311
+    },
+    {
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.645833Z",
+      "language": "Python",
+      "today_stars": 678
+    },
+    {
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.646117Z",
+      "language": "Python",
+      "today_stars": 115
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.646424Z",
+      "language": "JavaScript",
+      "today_stars": 616
+    },
+    {
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.646743Z",
+      "language": "Rust",
+      "today_stars": 442
+    },
+    {
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.647328Z",
+      "language": "JavaScript",
+      "today_stars": 471
+    },
+    {
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.647879Z",
+      "language": "C++",
+      "today_stars": 396
+    },
+    {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.648191Z",
+      "language": "Python",
+      "today_stars": 137
+    },
+    {
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-22T06:39:55.648463Z",
+      "language": "HTML",
+      "today_stars": 505
     }
   ],
   "product_hunt": [
     {
-      "title": "Hue",
-      "url": "https://www.producthunt.com/products/hue-5",
-      "description": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
+      "title": "CodeRabbit Secure",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "description": "Agentic security to fix hidden risks in your code Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-17T20:33:13Z"
+      "published_at": "2026-11-03T17:12:56Z"
+    },
+    {
+      "title": "SEO MCP by Screpy",
+      "url": "https://www.producthunt.com/products/screpy",
+      "description": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-20T14:19:48Z"
+    },
+    {
+      "title": "OpenWaka",
+      "url": "https://www.producthunt.com/products/openwaka",
+      "description": "An open-source AI employee for your whole team Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-16T07:33:33Z"
+    },
+    {
+      "title": "Tembo Bots",
+      "url": "https://www.producthunt.com/products/tembo-bots",
+      "description": "Hire AI teammates that own whole jobs, like QA or on-call Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-15T18:10:22Z"
+    },
+    {
+      "title": "Lomra",
+      "url": "https://www.producthunt.com/products/lomra",
+      "description": "Local-first AI canvas for image, video, and 3D workflows Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-20T19:49:21Z"
+    },
+    {
+      "title": "Lake Browser",
+      "url": "https://www.producthunt.com/products/lake-browser",
+      "description": "Private iPhone browser where your data + AI stays on device Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-17T05:21:22Z"
+    },
+    {
+      "title": "Elyx",
+      "url": "https://www.producthunt.com/products/elyx-2",
+      "description": "Design in your repo, by hand or with any AI agent Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-17T19:05:13Z"
+    },
+    {
+      "title": "WhatsUp",
+      "url": "https://www.producthunt.com/products/whatsup",
+      "description": "Find the AI agent making your Mac run hot Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-20T20:03:32Z"
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://www.producthunt.com/products/google",
+      "description": "Faster AI for everyday tasks and parallel agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-18T16:08:47Z"
+    },
+    {
+      "title": "Raycast Agents",
+      "url": "https://www.producthunt.com/products/raycast",
+      "description": "Run Claude Code and Codex in one Mac app Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-20T18:44:55Z"
     },
     {
       "title": "Morgen MCP",
@@ -104,13 +217,6 @@
       "published_at": "2026-12-14T17:04:11Z"
     },
     {
-      "title": "ZizkaDB",
-      "url": "https://www.producthunt.com/products/zizka-ai",
-      "description": "Open-source compliance database for AI agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-07T14:09:32Z"
-    },
-    {
       "title": "Tarry",
       "url": "https://www.producthunt.com/products/tarry",
       "description": "A personal assistant that runs the AI on your own PC Discussion | Link",
@@ -118,11 +224,11 @@
       "published_at": "2026-12-20T06:19:19Z"
     },
     {
-      "title": "Rocky",
-      "url": "https://www.producthunt.com/products/rocky-2",
-      "description": "AI Code Review With Your Own Models & Cloud Discussion | Link",
+      "title": "ZizkaDB",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "description": "Open-source compliance database for AI agents Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-18T07:54:06Z"
+      "published_at": "2026-12-07T14:09:32Z"
     },
     {
       "title": "Perch",
@@ -132,74 +238,18 @@
       "published_at": "2026-12-13T09:17:06Z"
     },
     {
-      "title": "Helix GTM",
-      "url": "https://www.producthunt.com/products/helix-gtm",
-      "description": "Each GTM task as an AI tool Discussion | Link",
+      "title": "Hue",
+      "url": "https://www.producthunt.com/products/hue-5",
+      "description": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-07T16:16:25Z"
+      "published_at": "2026-12-17T20:33:13Z"
     },
     {
-      "title": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
-      "description": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
+      "title": "Rocky",
+      "url": "https://www.producthunt.com/products/rocky-2",
+      "description": "AI Code Review With Your Own Models & Cloud Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-16T14:07:16Z"
-    },
-    {
-      "title": "Perplexity for Engineering",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
-      "description": "The coding agent that switches models mid-task Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-17T19:49:16Z"
-    },
-    {
-      "title": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "description": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-11-04T06:57:55Z"
-    },
-    {
-      "title": "Once UI 3.x",
-      "url": "https://www.producthunt.com/products/once-ui-for-figma",
-      "description": "The design system your AI agent writes, checks and runs Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-07T22:52:51Z"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "description": "Open-weight 1M-context model with parallel tool execution Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-14T12:34:12Z"
-    },
-    {
-      "title": "Wring 2.0",
-      "url": "https://www.producthunt.com/products/wring",
-      "description": "Redact secrets before you paste into AI, offline on your Mac Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-17T16:52:37Z"
-    },
-    {
-      "title": "ABBYY FineParser",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
-      "description": "Self-hosted document parsing that cuts LLM tokens by 40% Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-08T17:52:40Z"
-    },
-    {
-      "title": "Muse Realtime Voice",
-      "url": "https://www.producthunt.com/products/meta-ai",
-      "description": "Meta's real-time voice model with 200+ preset voices Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-17T18:09:01Z"
-    },
-    {
-      "title": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
-      "description": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-18T14:53:02Z"
+      "published_at": "2026-12-18T07:54:06Z"
     },
     {
       "title": "NeedleVox",
@@ -209,21 +259,56 @@
       "published_at": "2026-12-10T21:29:44Z"
     },
     {
-      "title": "Neural Canvas",
-      "url": "https://www.producthunt.com/products/neural-canvas-3",
-      "description": "AI draws as it talks. You change what happens next. Discussion | Link",
+      "title": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "description": "Self-hosted document parsing that cuts LLM tokens by 40% Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-17T23:41:09Z"
+      "published_at": "2026-12-08T17:52:40Z"
     },
     {
-      "title": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
-      "description": "Make a song with AI and edit it track by track Discussion | Link",
+      "title": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "description": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-17T14:27:12Z"
+      "published_at": "2026-11-04T06:57:55Z"
     }
   ],
   "openai": [
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T14:00:00Z"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T06:00:00Z"
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T05:44:00Z"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T00:00:00Z"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T00:00:00Z"
+    },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
@@ -246,9 +331,9 @@
       "published_at": "2026-12-18T08:00:00Z"
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "source": "OpenAI",
       "published_at": "2026-12-18T00:00:00Z"
     },
@@ -260,16 +345,16 @@
       "published_at": "2026-12-18T00:00:00Z"
     },
     {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "source": "OpenAI",
       "published_at": "2026-12-18T00:00:00Z"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "source": "OpenAI",
       "published_at": "2026-12-18T00:00:00Z"
     },
@@ -302,16 +387,16 @@
       "published_at": "2026-12-16T00:00:00Z"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "source": "OpenAI",
       "published_at": "2026-12-15T18:00:00Z"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "source": "OpenAI",
       "published_at": "2026-12-15T18:00:00Z"
     },
@@ -328,41 +413,6 @@
       "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "source": "OpenAI",
       "published_at": "2026-12-15T08:00:00Z"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "source": "OpenAI",
-      "published_at": "2026-12-14T20:00:00Z"
-    },
-    {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "source": "OpenAI",
-      "published_at": "2026-12-14T18:00:00Z"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "source": "OpenAI",
-      "published_at": "2026-12-14T12:00:00Z"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "source": "OpenAI",
-      "published_at": "2026-12-14T18:00:00Z"
-    },
-    {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "source": "OpenAI",
-      "published_at": "2026-12-14T00:00:00Z"
     }
   ],
   "anthropic": [],
@@ -510,185 +560,185 @@
   ],
   "hacker_news": [
     {
-      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-21T03:37:25Z",
-      "score": 6,
-      "comments": 2
+      "published_at": "2026-12-22T06:05:14Z",
+      "score": 57,
+      "comments": 8
     },
     {
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "title": "Real AI Pushback Might Begin",
+      "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-21T03:09:08Z",
-      "score": 133,
-      "comments": 49
-    },
-    {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T01:59:29Z",
-      "score": 10,
-      "comments": 0
-    },
-    {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T01:58:31Z",
-      "score": 137,
-      "comments": 66
-    },
-    {
-      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T01:55:11Z",
-      "score": 14,
-      "comments": 5
-    },
-    {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T01:45:19Z",
-      "score": 124,
-      "comments": 72
-    },
-    {
-      "title": "I though AI could build anything and I was happy to be wrong",
-      "url": "https://news.ycombinator.com/item?id=50984099",
-      "description": "I work at an tech entreprise and we are about to start piloting a new product. The idea is pretty simple, knowledge is spread out around docs, slack, support tickets, etc. and we build a product to centralize all the information and keep your documentation up to date. While I can't really go into the in depth details of how it works, we have a entity system with a pretty deep retrieval algorithm. I was having a conversation with one of the team lead about weather or not it was something anyone could just prompt into existence we both thought the answer was not but when I came by home I decided to test it out. I told astra 6.3 to look at the project and be brutally honest on weather or not AI could recreate it and from it's analysis it pretty much came to the same conclusion as us that it probably wouldn't be able to but I still had doubt so I actually tested it out. I told astra to spin up a new thread, explain the problem and tell it how it would built it. What it created was very very similar to what we had I was kind of shocked while everything wasn't 100% the same it was very close. In the morning I talked about it to my CTO (he worked on the project a bit) and he pretty much told me what it did wasn't very in depth and while the architecture it build was good there was a lot of hard problems that it glanced over and didn't really explain, for example how do you link entities or decide what entities are similar enough to be grouped together, I said fuck it since we pretty much have unlimited token and decided to build it. I started Astra 6.3 on persistent mode telling it to swarm as much as it wanted I didn't care and it worked for like 20h and the product it build was absolute shit. It's no where near production grade stuff, I even asked my previous thread to analyze the project and here's exactly what it said: I think we're observing something fairly fundamental about AI-driven development. When asked to design a system, the model can describe sophisticated abstractions remarkably well. When asked to implement it, the model has to make hundreds of decisions about what constitutes a satisfactory solution. And without sufficiently strong acceptance criteria, it can simplify away the very problems that made the architecture interesting. In this case, it described automatic knowledge reconciliation and ended up building a system that requires largely pre-reconciled knowledge. That's a meaningful difference. So yeah just wanted to share this experience with people, AI really give the impression that it can do pretty much anything but there are still limitations and place for engineering!",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T01:39:26Z",
-      "score": 4,
-      "comments": 4
-    },
-    {
-      "title": "Epic Games set to ban AI training on its products in ironic twist",
-      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T01:31:50Z",
-      "score": 10,
-      "comments": 4
-    },
-    {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T01:30:52Z",
-      "score": 286,
-      "comments": 56
-    },
-    {
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T00:50:08Z",
-      "score": 366,
-      "comments": 181
-    },
-    {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T00:41:17Z",
-      "score": 394,
-      "comments": 127
-    },
-    {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-20T23:50:36Z",
-      "score": 828,
-      "comments": 375
-    },
-    {
-      "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
-      "url": "https://peoplemakethings.com/diarize",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-20T23:28:01Z",
-      "score": 21,
-      "comments": 0
-    },
-    {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-20T23:00:07Z",
-      "score": 180,
-      "comments": 149
-    },
-    {
-      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
-      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-20T22:35:00Z",
-      "score": 24,
+      "published_at": "2026-12-22T04:30:31Z",
+      "score": 12,
       "comments": 1
     },
     {
-      "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
-      "url": "https://tangenteffect.com/posts/the-chefs-won/",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-20T20:59:09Z",
-      "score": 19,
-      "comments": 14
+      "published_at": "2026-12-22T03:39:25Z",
+      "score": 36,
+      "comments": 1
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-20T19:52:05Z",
-      "score": 597,
-      "comments": 173
+      "published_at": "2026-12-22T03:33:41Z",
+      "score": 231,
+      "comments": 64
     },
     {
-      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-      "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "description": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\"",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T02:25:42Z",
+      "score": 226,
+      "comments": 38
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-20T19:14:21Z",
-      "score": 39,
-      "comments": 10
+      "published_at": "2026-12-22T02:18:16Z",
+      "score": 403,
+      "comments": 171
     },
     {
-      "title": "Show HN: Sourcing All Marian McPartland Piano Jazz Episodes",
-      "url": "https://pianojazz.nyc",
-      "description": "Marian McPartland's piano jazz was an awesome show and featured a Mt Olympus of guests; overwhelming to look at the list. There were about 700 air dates. Several were re-airs so there are fewer episodes but I'm not sure how many. NPR has archived 299 of them. They're presented without any coherent organization on NPR's site. Re-airs are included in the year of the reair, and their archive only runs from 2008 for a show that debuted in 1978. I used an LLM to scrape NPR's piano jazz site (slowly) and turn it into a list. Then crossreferenced with wikipedia. Many episodes are missing from the archive. I know at least a handful of episodes were released as CDs. I will try and track some down. If you know of where to find any of these - open an issue or a PR! The code is open, it's just a static site on GH pages.",
+      "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
+      "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
+      "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-20T18:11:08Z",
+      "published_at": "2026-12-22T02:18:02Z",
       "score": 5,
-      "comments": 2
+      "comments": 5
     },
     {
-      "title": "What models do when humanity disappears",
-      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-20T18:09:31Z",
-      "score": 89,
-      "comments": 59
+      "published_at": "2026-12-22T01:24:01Z",
+      "score": 23,
+      "comments": 6
+    },
+    {
+      "title": "Ask HN: What does Anthropic think the world will be like post-singularity?",
+      "url": "https://news.ycombinator.com/item?id=51000157",
+      "description": "It seems that Anthropic, at least based on what can be inferred from their PR, believes very confidently that AI will be able to perform all tasks better, faster, and more cheaply than humans in 1-3 years. This world would mean the end to humans having economic utility, and in many cases, the end to all forms of scarcity predicated on humans being a bottleneck (basically the equivalent of the world's best lawyers, medical care, engineering becomes super cheap instantly accessible to everyone). It will be a massive unprecedented shift in every facet of civilization, culture, and the economy. The world will be as unrecognizable to us today as we would be to humans living in the Paleolithic era. Obviously the bad side could mean human disempowerment, making it very easy to remove almost all rights humans have without any recourse. However details regarding the possible good side are vague and concerning. What sense of security would a human have in a post-scarcity utopia, where at any moment every good thing they've been gifted could be taken away, or their living conditions could be conformed into a tortuous hellscape far beyond their understanding (in the same way that farm animals saw their living conditions shift far beyond their reckoning after factory farming came about). All these are concerns one must necessarily account for in the wake of a world transformed by ASI, but its presence in the public discourse is minimal. For anyone who works at Anthropic or knows anyone who does, what do you or they actually believe a good post-singularity world will look like for humans, in specific terms?",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T01:03:30Z",
+      "score": 5,
+      "comments": 7
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T00:09:39Z",
+      "score": 302,
+      "comments": 51
+    },
+    {
+      "title": "Paradox Interactive says GenAI use is mandatory, no longer a personal choice",
+      "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T23:26:39Z",
+      "score": 11,
+      "comments": 1
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T22:56:11Z",
+      "score": 73,
+      "comments": 15
+    },
+    {
+      "title": "GPT-6.2 Cyber",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T20:36:38Z",
+      "score": 22,
+      "comments": 0
+    },
+    {
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T20:35:49Z",
+      "score": 51,
+      "comments": 3
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "description": "See also https://www.jonat.li/writing/share-your-traces",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T19:52:37Z",
+      "score": 631,
+      "comments": 238
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "description": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T19:36:02Z",
+      "score": 1115,
+      "comments": 1250
+    },
+    {
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T19:10:16Z",
+      "score": 156,
+      "comments": 92
+    },
+    {
+      "title": "Updating Claude's Constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T18:00:19Z",
+      "score": 33,
+      "comments": 3
+    },
+    {
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "description": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users. So the question is: why is nothing else changing at all? In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years. I kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year. I can think of a few reasons for that: 1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out. 2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\". Or maybe I'm just blind to new features. But mostly I think the main reason is: 3. Why should anyone change a product that works? And I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are. That begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out? What does everybody think?",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T17:27:26Z",
+      "score": 302,
+      "comments": 382
+    },
+    {
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T16:49:21Z",
+      "score": 85,
+      "comments": 110
     }
   ],
-  "updated_at": "2026-12-21T05:32:24.631062Z"
+  "updated_at": "2026-12-22T06:39:57.335543Z"
 }
