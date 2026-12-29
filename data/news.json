@@ -1,104 +1,44 @@
 {
   "github_trending": [
     {
-      "title": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.416261Z",
-      "language": "Python",
-      "today_stars": 1579
-    },
-    {
       "title": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.416489Z",
+      "fetched_at": "2026-12-29T07:00:03.093642Z",
       "language": "Python",
-      "today_stars": 770
+      "today_stars": 1492
     },
     {
-      "title": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.416672Z",
+      "fetched_at": "2026-12-29T07:00:03.093870Z",
       "language": "Python",
-      "today_stars": 1913
+      "today_stars": 1853
     },
     {
-      "title": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.416851Z",
+      "fetched_at": "2026-12-29T07:00:03.094050Z",
+      "language": "Rust",
+      "today_stars": 841
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-29T07:00:03.094204Z",
       "language": "Python",
-      "today_stars": 675
-    },
-    {
-      "title": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.417191Z",
-      "language": "Python",
-      "today_stars": 963
-    },
-    {
-      "title": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.417359Z",
-      "language": "JavaScript",
-      "today_stars": 504
-    },
-    {
-      "title": "openai/whisper",
-      "url": "https://github.com/openai/whisper",
-      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.417519Z",
-      "language": "Python",
-      "today_stars": 204
-    },
-    {
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.417700Z",
-      "language": "Python",
-      "today_stars": 227
-    },
-    {
-      "title": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
-      "description": "Web UI for the pi coding agent",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.418021Z",
-      "language": "TypeScript",
-      "today_stars": 200
-    },
-    {
-      "title": "lusor-ai/lusor",
-      "url": "https://github.com/lusor-ai/lusor",
-      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.418201Z",
-      "language": "TypeScript",
-      "today_stars": 58
+      "today_stars": 1546
     },
     {
       "title": "NVIDIA/warp",
@@ -106,18 +46,96 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-28T06:19:07.418367Z",
+      "fetched_at": "2026-12-29T07:00:03.094359Z",
       "language": "Python",
-      "today_stars": 230
+      "today_stars": 680
+    },
+    {
+      "title": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-29T07:00:03.094504Z",
+      "language": "TypeScript",
+      "today_stars": 920
+    },
+    {
+      "title": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-29T07:00:03.094791Z",
+      "language": "Python",
+      "today_stars": 532
+    },
+    {
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-29T07:00:03.094937Z",
+      "language": "Python",
+      "today_stars": 2232
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-29T07:00:03.095093Z",
+      "language": "Python",
+      "today_stars": 1071
+    },
+    {
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "source": "GitHub Trending",
+      "published_at": "",
+      "fetched_at": "2026-12-29T07:00:03.095237Z",
+      "language": "Python",
+      "today_stars": 910
     }
   ],
   "product_hunt": [
     {
-      "title": "Learning Loop Lab",
-      "url": "https://www.producthunt.com/products/learning-loop-lab",
-      "description": "AI with moving diagrams Discussion | Link",
+      "title": "World Model for Agentic Commerce",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "description": "Stress-test your store checkout with AI agents before launch Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-26T18:28:51Z"
+      "published_at": "2026-12-17T14:44:32Z"
+    },
+    {
+      "title": "AI Engineering from Scratch",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "description": "From neural nets to production AI in 542 free lessons Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-18T12:41:32Z"
+    },
+    {
+      "title": "NotClass",
+      "url": "https://www.producthunt.com/products/notclass",
+      "description": "A whiteboard with an AI teacher that won’t think for you Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-18T14:19:03Z"
+    },
+    {
+      "title": "Claude Cross-Project Messaging",
+      "url": "https://www.producthunt.com/products/claude",
+      "description": "Let your Claude projects talk to each other Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-27T18:41:48Z"
+    },
+    {
+      "title": "visiongrep",
+      "url": "https://www.producthunt.com/products/visiongrep",
+      "description": "grep for images, built for AI agents Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-27T12:51:26Z"
     },
     {
       "title": "Canva Dream Lab",
@@ -127,6 +145,20 @@
       "published_at": "2026-12-15T14:40:36Z"
     },
     {
+      "title": "Hy4.1-flash",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "description": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-24T05:17:01Z"
+    },
+    {
+      "title": "Learning Loop Lab",
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "description": "AI with moving diagrams Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-26T18:28:51Z"
+    },
+    {
       "title": "ElevenLabs Voice Design v4",
       "url": "https://www.producthunt.com/products/elevenlabs",
       "description": "Create realistic AI voices from a simple text description Discussion | Link",
@@ -134,11 +166,25 @@
       "published_at": "2026-12-26T08:17:42Z"
     },
     {
-      "title": "Hy4.1-flash",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "description": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link",
+      "title": "SolidCraft",
+      "url": "https://www.producthunt.com/products/solidcraft",
+      "description": "Open-source 3D CAD for you and your coding agent Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-24T05:17:01Z"
+      "published_at": "2026-12-25T04:18:39Z"
+    },
+    {
+      "title": "Vercel Racing Club",
+      "url": "https://www.producthunt.com/products/vercel",
+      "description": "Race against drivers trained by leading AI models Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-23T19:42:12Z"
+    },
+    {
+      "title": "Figma for ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
+      "description": "Design, spec and hand off to code without leaving ChatGPT Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-15T17:55:40Z"
     },
     {
       "title": "Google Flow Agent",
@@ -155,32 +201,11 @@
       "published_at": "2026-12-21T20:51:09Z"
     },
     {
-      "title": "Google Stitch Skills",
-      "url": "https://www.producthunt.com/products/stitch-by-google",
-      "description": "Give AI coding agents the power of Google Stitch Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-25T19:48:52Z"
-    },
-    {
       "title": "ThinkRail",
       "url": "https://www.producthunt.com/products/thinkrail",
       "description": "the agentic IDE that gets better every time you use it Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-10-26T10:28:19Z"
-    },
-    {
-      "title": "SolidCraft",
-      "url": "https://www.producthunt.com/products/solidcraft",
-      "description": "Open-source 3D CAD for you and your coding agent Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-25T04:18:39Z"
-    },
-    {
-      "title": "Figma for ChatGPT",
-      "url": "https://www.producthunt.com/products/figma",
-      "description": "Design, spec and hand off to code without leaving ChatGPT Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-15T17:55:40Z"
     },
     {
       "title": "Second Brain for AI 4.2",
@@ -190,11 +215,11 @@
       "published_at": "2026-12-23T04:26:12Z"
     },
     {
-      "title": "Vercel Racing Club",
-      "url": "https://www.producthunt.com/products/vercel",
-      "description": "Race against drivers trained by leading AI models Discussion | Link",
+      "title": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "description": "Give AI coding agents the power of Google Stitch Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-23T19:42:12Z"
+      "published_at": "2026-12-25T19:48:52Z"
     },
     {
       "title": "Pushary for Partners",
@@ -209,34 +234,6 @@
       "description": "Evaluate agent trajectories with answers tied to evidence Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-12-16T17:46:47Z"
-    },
-    {
-      "title": "Airgen",
-      "url": "https://www.producthunt.com/products/airgen",
-      "description": "Self-improving AI agent teams in your own cloud Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-23T10:49:38Z"
-    },
-    {
-      "title": "Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "description": "Generate realistic sound for games, videos and animations Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-24T10:32:34Z"
-    },
-    {
-      "title": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "description": "Give every coding agent its own copy of your cloud stack Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-23T18:20:09Z"
-    },
-    {
-      "title": "21st",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "description": "Teach your coding agent your design taste Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-23T17:39:21Z"
     }
   ],
   "openai": [
@@ -526,185 +523,185 @@
   ],
   "hacker_news": [
     {
-      "title": "Ask HN: What does AI 2.0 look like?",
-      "url": "https://news.ycombinator.com/item?id=51082303",
-      "description": "Let's say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)? I think about the Dot Com bubble. It had a big impact, but it's not like the web faded away, it actually got better. AI isn't going anywhere, but it might take a new shape. Thoughts?",
-      "source": "Hacker News",
-      "published_at": "2026-12-28T05:26:04Z",
-      "score": 5,
-      "comments": 7
-    },
-    {
-      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+      "title": "AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-28T03:46:30Z",
-      "score": 30,
-      "comments": 3
+      "published_at": "2026-12-29T05:47:47Z",
+      "score": 39,
+      "comments": 12
     },
     {
-      "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-      "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
+      "title": "Can America beat China in open AI models?",
+      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-28T03:25:45Z",
-      "score": 5,
+      "published_at": "2026-12-29T05:08:22Z",
+      "score": 4,
       "comments": 1
     },
     {
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "url": "https://chord.xerus.ai",
-      "description": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or I also don't mind a co-founder but I wasn't able to find a suitable match in my circle. I want tips on how to get my first customer and possible feedback on the app.",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-28T03:23:34Z",
+      "published_at": "2026-12-29T05:03:20Z",
+      "score": 17,
+      "comments": 0
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T04:13:21Z",
+      "score": 235,
+      "comments": 124
+    },
+    {
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T01:30:04Z",
+      "score": 124,
+      "comments": 62
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T01:18:53Z",
+      "score": 387,
+      "comments": 262
+    },
+    {
+      "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+      "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T00:58:12Z",
+      "score": 3,
+      "comments": 0
+    },
+    {
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "description": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched. You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T00:28:19Z",
       "score": 9,
       "comments": 2
     },
     {
-      "title": "Ask HN: What does your local LLM setup look like?",
-      "url": "https://news.ycombinator.com/item?id=51081027",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-28T02:54:36Z",
-      "score": 8,
-      "comments": 3
+      "published_at": "2026-12-28T23:38:45Z",
+      "score": 66,
+      "comments": 2
     },
     {
-      "title": "Virtua Fighter: Unused Graphics and Models, and More",
-      "url": "https://sudden-desu.net/entry/virtua-fighter/",
-      "description": "Hacker News 上的 AI 相关讨论。",
+      "title": "Hit a Guardrail- File a Chargeback",
+      "url": "https://news.ycombinator.com/item?id=51095831",
+      "description": "I was working on my personal website project last night and hit claude's guardrails for no reason. I filed a chargeback, and cancelled my subscription. I paid for a service and the service was not provided as advertised. I encourage others to do the same if you feel frustrated and willing to switch.",
       "source": "Hacker News",
-      "published_at": "2026-12-28T02:50:02Z",
-      "score": 5,
-      "comments": 0
+      "published_at": "2026-12-28T22:53:08Z",
+      "score": 23,
+      "comments": 13
     },
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "description": "Hacker News 上的 AI 相关讨论。",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "description": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now. Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I'm personally most excited about is from our blind listening test. We collected hundreds of ratings from human listeners on the quality of vocal stems, and people rated the outputs of our model just as highly as the ground truth stems (and much higher than prior models). We recently published a research paper on this, and now we’re extremely happy to be open sourcing the weights + inference code under the MIT license! I'd love to hear what you think, what you end up using it for, and if it falls short of other models for anything. Happy to answer questions! Paper: https://arxiv.org/abs/2612.27694 GitHub: https://github.com/facebookresearch/stem-fission Hugging Face: https://huggingface.co/facebook/stem-fission",
       "source": "Hacker News",
-      "published_at": "2026-12-28T02:32:15Z",
-      "score": 789,
-      "comments": 216
+      "published_at": "2026-12-28T21:28:47Z",
+      "score": 100,
+      "comments": 30
     },
     {
-      "title": "How hospitals are integrating AI while trying to protect privacy",
-      "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-28T01:09:11Z",
-      "score": 7,
+      "published_at": "2026-12-28T21:00:54Z",
+      "score": 34,
+      "comments": 12
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:39:57Z",
+      "score": 480,
+      "comments": 93
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:36:56Z",
+      "score": 881,
+      "comments": 305
+    },
+    {
+      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/anycua/kalino",
+      "description": "Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they had different problems, so I decided to develop my own. After several days and nights of development on Kalino, I finished a version I thought was pretty good and chose to release it. To be honest, we don't have a native full-duplex model like Skydive's. So currently, the open-source version mainly depends on screenshots and ASR and other things in the pipeline to fit Skydive's process. Surprisingly, as long as you try your best to optimize the engineering pipelines and do extreme efficiency optimization in every corner, you can also achieve a replica that's close to Skydive, but cheaper. It does have some merits, such as a 10 MB Rust-based release, a Sans-I/O core, a virtual clock, streaming ASR, a backend abstraction to support Linux, macOS and Win, and support for ChatGPT subscriptions, LLM APIs and self-hosted models. But I prefer to show my feeling about using it. Kalino will keep listening whenever you want to speak with it. You can interrupt it at any time and it can start some action before you finish speaking, once it detects your command. For the overall experience, I think it can already help me a lot when I don't want to move my hand on the keyboard and mouse. Also, it will ask twice to get your permission for sensitive operations, so it's safe. Regarding the score, Kalino ranks #1 among open-source Skydive alternatives on the third-party SkyBench ( https://0xtigerclaw.github.io/skybench/ ). #0 is Skydive itself. Watch the uncut demo here: https://youtu.be/b4NtO6rwGaw Docs: https://heykalino.com/docs/ Code: https://github.com/anycua/kalino Website: https://heykalino.com/",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:35:45Z",
+      "score": 17,
+      "comments": 2
+    },
+    {
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T20:15:36Z",
+      "score": 35,
       "comments": 1
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "description": "Hacker News 上的 AI 相关讨论。",
+      "title": "Tell HN: I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "description": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business. I think we are still at a point where a lot of businesses have a core of engineers that have been around before AI got better (I think the middle of this past year) who have the mental models to keep things going. I also think there are many angry and insecure men out there who seem really get off on thinking AI will take away software engineering jobs. I still think the process matters, and this thinking we have now is the result of a decades long VC marketing campaign that made us believe the next Facebook is simply an idea away. Queue the oft linked \"No Silver Bullet\" essay. My prediction is that development will go back to a cursor-esque balance where people can reason about things but have easy IDE access to spot bugs, typos, and ideate. But I think the firms, if any, that have kept a balance approach will win out. I think that some things will go back to on-prem. I think if it comes out that these AI labs are training on private IP people will protect it. I think the smaller models have gotten good enough. I think that AI mental load will be a real thing, where catching a whiff of an AI generated ouput or text will cause the reader to turn away immediately. I have always felt that if AI were actually that great, the people who would be most afraid would be big tech. Microsoft, Amazon, Google, etc. They don't seem too worried. I also don't think I have used anything new that was made by AI? I use the LLM's themselves all the time - but I really cannot think of anything new I use that was made by AI. Some positives: I think Replit and Loveable make sense though. Other than wordpress and substack there was no real solution to get a blog up quickly or any site. Even just a landing page. I think that integrations are no longer a thorn in everyone's side. I think parsing through endless documentation on sites that didnt implement even intermediate search functionality was a huge chore. I am glad to not have to do that as much, or at least be way more easily pointed to the page I need to get to. Just my thoughts - I think tooling for more human driven development will be hot in the coming years.",
       "source": "Hacker News",
-      "published_at": "2026-12-28T00:19:36Z",
-      "score": 87,
-      "comments": 54
+      "published_at": "2026-12-28T19:28:44Z",
+      "score": 276,
+      "comments": 231
     },
     {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-27T23:05:55Z",
-      "score": 218,
-      "comments": 212
+      "published_at": "2026-12-28T18:51:26Z",
+      "score": 75,
+      "comments": 14
     },
     {
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-27T21:24:28Z",
+      "published_at": "2026-12-28T18:06:20Z",
+      "score": 159,
+      "comments": 26
+    },
+    {
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "description": "There's no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it's easy to imagine the most negative scenario of the job being automated away. However there's also probably a more optimistic probable scenario too. What might that look like?",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T14:30:45Z",
       "score": 68,
-      "comments": 77
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T19:28:49Z",
-      "score": 213,
       "comments": 152
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T15:01:07Z",
-      "score": 175,
-      "comments": 211
-    },
-    {
-      "title": "Google DeepMind: From AGI to ASI",
-      "url": "https://arxiv.org/abs/2606.12683",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T14:48:28Z",
-      "score": 16,
-      "comments": 5
-    },
-    {
-      "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
-      "url": "https://open-3d-london.maxharrison.me",
-      "description": "I'm trying to utilise AI coding agent's recent advancements in 3D modelling to create an accurate and recognisable model of London to drive around in. Thought it would be fun to crowdsource some of this modelling with people at home with spare AI tokens, from people who might find modelling their street fun. Hope you guys enjoy!",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T13:57:07Z",
-      "score": 9,
-      "comments": 0
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T13:29:24Z",
-      "score": 390,
-      "comments": 302
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T09:16:39Z",
-      "score": 541,
-      "comments": 266
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T04:46:00Z",
-      "score": 143,
-      "comments": 73
-    },
-    {
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "description": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T02:48:26Z",
-      "score": 76,
-      "comments": 88
-    },
-    {
-      "title": "Ask HN: Is your 3D printer worth the time and money?",
-      "url": "https://news.ycombinator.com/item?id=51067585",
-      "description": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints? I am thinking to get one for my 6 year old for next year. so what do you think? are 3D printers still a novelty gadgets ?",
-      "source": "Hacker News",
-      "published_at": "2026-12-26T22:31:45Z",
-      "score": 66,
-      "comments": 107
     }
   ],
-  "updated_at": "2026-12-28T06:19:08.891280Z"
+  "updated_at": "2026-12-29T07:00:05.165500Z"
 }
