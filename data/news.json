@@ -6,59 +6,19 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.014232Z",
+      "fetched_at": "2027-01-01T06:47:11.363003Z",
       "language": "Python",
-      "today_stars": 2326
+      "today_stars": 1260
     },
     {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.014720Z",
-      "language": "Rust",
-      "today_stars": 1065
-    },
-    {
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.014872Z",
-      "language": "Python",
-      "today_stars": 2052
-    },
-    {
-      "title": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.015048Z",
-      "language": "Go",
-      "today_stars": 635
-    },
-    {
-      "title": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.015192Z",
-      "language": "HTML",
-      "today_stars": 1024
-    },
-    {
-      "title": "coreyhaines31/marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.015370Z",
-      "language": "JavaScript",
-      "today_stars": 313
+      "fetched_at": "2027-01-01T06:47:11.363497Z",
+      "language": "TypeScript",
+      "today_stars": 207
     },
     {
       "title": "opendatalab/MinerU",
@@ -66,55 +26,59 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.015595Z",
+      "fetched_at": "2027-01-01T06:47:11.363707Z",
       "language": "Python",
-      "today_stars": 403
+      "today_stars": 968
     },
     {
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.015970Z",
-      "language": "Shell",
-      "today_stars": 541
+      "fetched_at": "2027-01-01T06:47:11.364325Z",
+      "language": "TypeScript",
+      "today_stars": 318
     },
     {
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "source": "GitHub Trending",
       "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.016380Z",
-      "language": "Python",
-      "today_stars": 520
-    },
-    {
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "source": "GitHub Trending",
-      "published_at": "",
-      "fetched_at": "2026-12-31T06:12:58.016563Z",
-      "language": "Python",
-      "today_stars": 776
+      "fetched_at": "2027-01-01T06:47:11.364526Z",
+      "language": "Go",
+      "today_stars": 35
     }
   ],
   "product_hunt": [
     {
-      "title": "Anvil",
-      "url": "https://www.producthunt.com/products/anvil-9",
-      "description": "Train open models with Claude Code, Codex, or any agent Discussion | Link",
+      "title": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "description": "Create images, video and audio with local AI Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-25T06:34:55Z"
+      "published_at": "2026-12-31T04:02:02Z"
     },
     {
-      "title": "workflou",
-      "url": "https://www.producthunt.com/products/workflou",
-      "description": "AI wrote your app. Now see how it works. Discussion | Link",
+      "title": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "description": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-29T21:55:23Z"
+      "published_at": "2026-12-29T18:03:33Z"
+    },
+    {
+      "title": "0security",
+      "url": "https://www.producthunt.com/products/0security",
+      "description": "Open source AI agents that find and fix security holes Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-30T17:01:50Z"
+    },
+    {
+      "title": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta",
+      "description": "Turn a video into a moving 3D model Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-29T12:12:23Z"
     },
     {
       "title": "Tesser",
@@ -124,39 +88,11 @@
       "published_at": "2026-12-29T21:38:16Z"
     },
     {
-      "title": "YapShelf",
-      "url": "https://www.producthunt.com/products/yapshelf",
-      "description": "Turn the AI chats you already have into a second brain Discussion | Link",
+      "title": "Anvil",
+      "url": "https://www.producthunt.com/products/anvil-9",
+      "description": "Train open models with Claude Code, Codex, or any agent Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-29T06:23:27Z"
-    },
-    {
-      "title": "Tencent Hy Hypa",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "description": "Coding-agent harnesses, adapted to control robots Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-28T13:25:05Z"
-    },
-    {
-      "title": "GitHub Copilot Automations for JetBrains",
-      "url": "https://www.producthunt.com/products/github-copilot",
-      "description": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-29T07:13:40Z"
-    },
-    {
-      "title": "Ideogram Canvas",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "description": "Build reusable AI workflows for image, video and 3D Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-29T09:56:25Z"
-    },
-    {
-      "title": "Remote for Aware Sessions",
-      "url": "https://www.producthunt.com/products/aware-10",
-      "description": "Share a live coding agent session with a link Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-29T08:24:10Z"
+      "published_at": "2026-12-25T06:34:55Z"
     },
     {
       "title": "CPM-o Desktop",
@@ -166,11 +102,60 @@
       "published_at": "2026-12-30T02:56:05Z"
     },
     {
+      "title": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "description": "Build reusable AI workflows for image, video and 3D Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-29T09:56:25Z"
+    },
+    {
+      "title": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "description": "Coding-agent harnesses, adapted to control robots Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-28T13:25:05Z"
+    },
+    {
+      "title": "Remote for Aware Sessions",
+      "url": "https://www.producthunt.com/products/aware-10",
+      "description": "Share a live coding agent session with a link Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-29T08:24:10Z"
+    },
+    {
       "title": "AI USB Hub",
       "url": "https://www.producthunt.com/products/ai-usb-hub",
       "description": "Let your AI agent reboot one USB device at a time Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-12-30T05:44:16Z"
+    },
+    {
+      "title": "YapShelf",
+      "url": "https://www.producthunt.com/products/yapshelf",
+      "description": "Turn the AI chats you already have into a second brain Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-29T06:23:27Z"
+    },
+    {
+      "title": "workflou",
+      "url": "https://www.producthunt.com/products/workflou",
+      "description": "AI wrote your app. Now see how it works. Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-29T21:55:23Z"
+    },
+    {
+      "title": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "description": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-29T07:13:40Z"
+    },
+    {
+      "title": "Claude Saved Logins",
+      "url": "https://www.producthunt.com/products/claude",
+      "description": "Let Claude sign in to websites and keep working for you Discussion | Link",
+      "source": "Product Hunt",
+      "published_at": "2026-12-27T19:10:47Z"
     },
     {
       "title": "Neuralis",
@@ -187,46 +172,11 @@
       "published_at": "2026-12-16T19:43:11Z"
     },
     {
-      "title": "Claude Saved Logins",
-      "url": "https://www.producthunt.com/products/claude",
-      "description": "Let Claude sign in to websites and keep working for you Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-27T19:10:47Z"
-    },
-    {
-      "title": "Roque",
-      "url": "https://www.producthunt.com/products/roque",
-      "description": "One workspace and shared memory for all your AI agents Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-11T22:21:39Z"
-    },
-    {
       "title": "TinyASR by Telegram",
       "url": "https://www.producthunt.com/products/telegram-messenger",
       "description": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
       "source": "Product Hunt",
       "published_at": "2026-12-28T12:18:27Z"
-    },
-    {
-      "title": "Latte",
-      "url": "https://www.producthunt.com/products/latte",
-      "description": "Queue up Claude Code, close your laptop, go to bed Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-28T14:51:36Z"
-    },
-    {
-      "title": "Step Code",
-      "url": "https://www.producthunt.com/products/step-3-5-flash",
-      "description": "StepFun’s coding agent for long-running tasks Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-29T03:06:07Z"
-    },
-    {
-      "title": "ClipStyles",
-      "url": "https://www.producthunt.com/products/clipstyles",
-      "description": "The video editor for Claude that makes finished reels Discussion | Link",
-      "source": "Product Hunt",
-      "published_at": "2026-12-28T11:22:24Z"
     },
     {
       "title": "Nuko",
@@ -236,11 +186,11 @@
       "published_at": "2026-12-29T06:38:25Z"
     },
     {
-      "title": "MiniArtisan",
-      "url": "https://www.producthunt.com/products/miniartisan",
-      "description": "Design laser cut book nooks & wooden models Discussion | Link",
+      "title": "Latte",
+      "url": "https://www.producthunt.com/products/latte",
+      "description": "Queue up Claude Code, close your laptop, go to bed Discussion | Link",
       "source": "Product Hunt",
-      "published_at": "2026-12-22T22:26:36Z"
+      "published_at": "2026-12-28T14:51:36Z"
     }
   ],
   "openai": [
@@ -530,185 +480,185 @@
   ],
   "hacker_news": [
     {
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
-      "description": "Hacker News 上的 AI 相关讨论。",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "description": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique. I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case. I'm really happy with how it turned out on both desktop and mobile. I hope it's helpful and interesting to you, and I would love any comments or feedback you guys have! Happy folding! (yes this is a new account post, sorry! I've read a lot of posts and things in the past years, just never had a reason to create an account)",
       "source": "Hacker News",
-      "published_at": "2026-12-31T05:56:02Z",
-      "score": 24,
+      "published_at": "2027-01-01T06:00:27Z",
+      "score": 9,
       "comments": 0
     },
     {
-      "title": "Human directed agent swarm claims to have found a lot of fraud by City of Austin",
-      "url": "https://twitter.com/atxdatadigger/status/2131392602280694217",
+      "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
+      "url": "https://bsdproof.com/#conjecture",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-31T05:12:46Z",
-      "score": 8,
-      "comments": 3
+      "published_at": "2027-01-01T05:24:21Z",
+      "score": 5,
+      "comments": 2
     },
     {
-      "title": "Claude sending plain-text chat titles to Sift Science",
-      "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+      "title": "Tell HN: Today I have some hope about programming",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "description": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous. and i started cleaning up a bit of it myself with my human fingers and it felt really good. so i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to. i think next year is going to be a good one.",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T02:45:08Z",
+      "score": 105,
+      "comments": 46
+    },
+    {
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-31T04:22:46Z",
-      "score": 13,
+      "published_at": "2027-01-01T02:27:19Z",
+      "score": 60,
       "comments": 5
     },
     {
-      "title": "Request Your Claude Data",
-      "url": "https://declauding.org/",
+      "title": "Anthropic CTO on recent privacy incidents: \"We didn't meet that bar\"",
+      "url": "https://twitter.com/anthropicai/status/2138823724597948788",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-31T04:22:03Z",
-      "score": 159,
-      "comments": 16
+      "published_at": "2027-01-01T02:25:45Z",
+      "score": 16,
+      "comments": 5
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "Free AI Recommendations",
+      "url": "https://news.ycombinator.com/item?id=51141577",
+      "description": "If your AI budget was $0.00, what would you recommend using, and why? Many thanks. :)",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T01:46:10Z",
+      "score": 8,
+      "comments": 2
+    },
+    {
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "url": "https://github.com/rubberduckmaths/octonary-cubic",
+      "description": "The recent big proofs coming in contain fundamental new tools that can solve many 1000's of problems out there. Anthropics langlands drop yesterday unblocks many 1000's of theories after a quick audit of what it contains and what's still out there. They are currently being used to solve the biggest problems by these big companies but as an individual you can create Lean proofs of a lot of smaller theorems even without access to the state of the art model. You do not need to know how the mathematical tools behind the Langlands drop or OpenAIs GRH drop work precisely. Anthropics Langlands drop yesterday is extraordinarily complex to fully understand but if you can understand that it's a new mathematical tool that can be used to solve a big backlog of problems you can take that proof and start solving some of the backlog for maths that's out there. Eg. one i did yesterday (it takes about 24hours to build lean proofs on my slow computer but i should be able to post one a day from here on for a few years at this rate and given the backlog that's out there). https://github.com/rubberduckmaths/octonary-cubic Lean proof of Hasse principle for nonsingular cubic forms in eight variables over ℚ This was proof was previously blocked by the need for a proof of HasseWeilSerre but the drop yesterday had a proof for that on its way to GRH. So here's a full lean proof of a theory that previously had assumptions. I get that it's a minor theory but i still find this interesting that there's problems that are very solvable by publicly available models. Yes it's a relatively minor achievement to knock these out but why not?",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T01:32:26Z",
+      "score": 5,
+      "comments": 0
+    },
+    {
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-31T01:14:32Z",
-      "score": 364,
-      "comments": 90
+      "published_at": "2027-01-01T01:24:45Z",
+      "score": 16,
+      "comments": 0
     },
     {
-      "title": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-      "url": "https://news.ycombinator.com/item?id=51126369",
-      "description": "In October, Anthropic showed that the NIST elliptic-curve seeds were lrand48 output seeded from Unix timestamps, after noticing that every 32-bit word of some seeds had its top bit clear - the signature of a 31-bit generator stored in 32-bit slots. I applied the same observation to a different NSA artefact: the KEA key-exchange example in the SKIPJACK and KEA Algorithm Specifications (v2.0, 29 May 1998), page 19, which gives four 160-bit exponents ra, rb, xa, xb. All twenty 32-bit words of the four values have bit 31 clear (p ≈ 2⁻¹⁶ for uniform values below q). Solving each value as its own LCG gave an odd generator (0x6E067F11, 0x56651C2C mod 2³¹) and three unexplained seeds - which turned out to be consecutive states of the plain BSD rand() LCG, x ← 1103515245·x + 12345 mod 2³¹, ending at 1. The \"generator\" was rand() composed four times. In full: the four values are rand() calls 1–20 from a fresh process, never seeded, dealt round-robin one word per call (call 1 → ra word 1, call 2 → rb word 1, call 3 → xa, call 4 → xb, call 5 → ra word 2, …). The first output, 0x41C67EA6 = 1103527590, is the number every C programmer has seen from an unseeded rand() on BSD-derived systems, and it is printed as the last word of ra. The variant is 4.3BSD's rand.c (full state returned, randx = 1), which rules out glibc and the SVR4 family and places the program on a BSD-lineage machine. python M = 1 << 31 V = {'ra': 0x6201dd56237c228a3f54bc7e794bdf3241c67ea6, 'rb': 0x52bfa1d72f1cf0fb0ff6d5df15fb7483167eb0e7, 'xa': 0x62319ac47de145180abd322c59e2b6002781e494, 'xb': 0x63decdad4487eb7131dff4f51cfbae39446b9b3d} x, w = 1, {k: [] for k in V} for call in range(20): x = (1103515245 * x + 12345) % M w[['ra', 'rb', 'xa', 'xb'][call % 4]].append(x) for k, v in V.items(): assert sum(w[k][i] << (32 * i) for i in range(5)) == v, k print(\"all four regenerated from rand() with default seed 1\") What it does and doesn't mean: no security impact - test-vector keys are public by construction and KEA is long withdrawn. It is a second NSA artefact from the 1990s shown to be plain C-library randomness, this time with the seed itself recovered, and the interleaving is a useful lesson for anyone sweeping generators against published constants. It does not explain the one NIST seed still open, B-163: rand() doesn't produce it under any stride, packing or seed, and neither does anything else I've tried (ledger in a companion repo). The KEA spec's own p and q are also not from this stream. Prior-work check: the values have been copied around since 1998 (Cryptome, Curtin's transcription, Plumb's implementation notes, library test suites) but I found no analysis of their origin and no prior mention of the 1103527590 link. If anyone knows of one, I'd like to cite it. Independent reproduction welcome, it's the script above. https://github.com/checkmate-automate/certicom-seed-provenance/tree/main/kea",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://opengamemaster.com/",
+      "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-30T23:50:58Z",
+      "published_at": "2027-01-01T01:22:38Z",
+      "score": 32,
+      "comments": 26
+    },
+    {
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T01:20:18Z",
+      "score": 156,
+      "comments": 38
+    },
+    {
+      "title": "The Cheapest AI Can Be the Most Expensive",
+      "url": "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T00:39:26Z",
+      "score": 10,
+      "comments": 0
+    },
+    {
+      "title": "Coding Agents Are State-of-the-Art Computer Vision Models",
+      "url": "https://code-vision-model.com/",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T00:36:57Z",
+      "score": 8,
+      "comments": 4
+    },
+    {
+      "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
+      "url": "https://news.ycombinator.com/item?id=51140704",
+      "description": "Big sadge. In September or so OpenAI granted 62,500 credits to Pro subscribers with an expiration date of 12/31. Naturally, I assumed that meant the end of the day!!! At 4 PM PST, my remaining 40,000 credits vanished and a bunch of tasks I had running in the background abruptly stopped. Also when I last checked, i had 40% of my weekly usage still remaining. That is also now at 0% Was this a bug/unintended UTC cutoff? I imagine most customers expected to be able to use their credits through the end of December 31st...",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T00:19:34Z",
+      "score": 13,
+      "comments": 10
+    },
+    {
+      "title": "AI Predictions for 2027",
+      "url": "https://www.ondruska.com/p/5-ai-predictions-for-2027",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T00:04:44Z",
+      "score": 3,
+      "comments": 1
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "description": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed test in Claude Desktop ( https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it ( https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary. - Anthropic expanded its safeguards ( https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work ( https://news.ycombinator.com/item?id=50968353 ), and a preprint ( https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5. - Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research ( https://www.anthropic.com/news/expanding-safeguards-ai-resea... ), but Anthropic's internal research models have no such limit. Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs. What do you think is driving this? Is it a change in direction?",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T23:58:38Z",
+      "score": 119,
+      "comments": 124
+    },
+    {
+      "title": "AI prevents racism by erasing races",
+      "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T23:46:35Z",
+      "score": 17,
+      "comments": 1
+    },
+    {
+      "title": "Automating Planning Research with AI Agents",
+      "url": "https://arxiv.org/abs/2612.48240",
+      "description": "Hacker News 上的 AI 相关讨论。",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T23:42:34Z",
       "score": 6,
       "comments": 0
     },
     {
-      "title": "What Are Humans Worth in a Post-AI World?",
-      "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "title": "AI-generated ads in 2026 and 2027",
+      "url": "https://www.electricsheep4sale.com/posts/ai-ads-2026/",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-30T23:47:53Z",
-      "score": 13,
-      "comments": 12
-    },
-    {
-      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-      "url": "https://arxiv.org/abs/2612.40127",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T22:34:47Z",
-      "score": 117,
-      "comments": 40
-    },
-    {
-      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T22:32:15Z",
-      "score": 41,
+      "published_at": "2026-12-31T22:48:27Z",
+      "score": 7,
       "comments": 1
     },
     {
-      "title": "Show HN: Paulette 1, a frontier model with 8 billion experts",
-      "url": "https://askpaulette.com/",
+      "title": "OpenAI releases math papers on cosmic censorship, Navier-Stokes blowup and more",
+      "url": "https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints",
       "description": "Hacker News 上的 AI 相关讨论。",
       "source": "Hacker News",
-      "published_at": "2026-12-30T21:11:15Z",
-      "score": 5,
-      "comments": 1
-    },
-    {
-      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T20:20:51Z",
-      "score": 41,
-      "comments": 24
-    },
-    {
-      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-      "url": "https://github.com/mishafyi/OpenDesign-MCP",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T20:18:17Z",
-      "score": 17,
-      "comments": 2
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "description": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions. so we added native p2p screen sharing to strict. - screen capture via screencapturekit - hw accelerated hevc via videotoolbox (h.264 fallback) - zero copy gpu decode via iosurface - streams directly over tailscale / wireguard - native macos shortcuts, clipboard, multi display, system audio, keep awake etc. - works standalone if you have no use for the github actions runner or computer use mcp. uses tailscale identity to auto approve connections between machines you own (otherwise you'd need to be physically present to approve the request which somewhat defeats the purpose). free, native, apple silicon, macos 26+. no strict account or relay servers of our own. https://strict.ai/features/screen-sharing iOS coming soon, pending apple approval... as always",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T19:16:35Z",
-      "score": 60,
-      "comments": 28
-    },
-    {
-      "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
-      "url": "https://thenewstack.io/no-claude-license-mitnc/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T19:10:42Z",
-      "score": 42,
-      "comments": 7
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "description": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T18:09:34Z",
-      "score": 498,
-      "comments": 408
-    },
-    {
-      "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
-      "url": "https://arxiv.org/abs/2612.38354",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T17:57:13Z",
-      "score": 18,
+      "published_at": "2026-12-31T22:43:36Z",
+      "score": 8,
       "comments": 0
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "description": "Hacker News 上的 AI 相关讨论。",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex.",
       "source": "Hacker News",
-      "published_at": "2026-12-30T16:34:35Z",
-      "score": 478,
-      "comments": 147
-    },
-    {
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T15:42:51Z",
-      "score": 65,
-      "comments": 30
-    },
-    {
-      "title": "Ask HN: How has your attention span changed in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51119725",
-      "description": "Hi HN, As the year winds down, time for a little introspection. I've personally found that my ability to sit down and focus on a task is vastly diminished. Maybe due to heavy reliance on the async agentic coding loop; maybe it's the easy distractions on my phone or workstation; maybe it's the lack of dopamine hits when coding. Getting things done is ironically harder with all of this \"help\" from AI. What about you?",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T15:07:32Z",
-      "score": 43,
-      "comments": 47
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "description": "Hacker News 上的 AI 相关讨论。",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T12:10:02Z",
-      "score": 91,
-      "comments": 35
+      "published_at": "2026-12-31T22:33:02Z",
+      "score": 463,
+      "comments": 342
     }
   ],
-  "updated_at": "2026-12-31T06:12:59.545954Z"
+  "updated_at": "2027-01-01T06:47:12.976898Z"
 }
